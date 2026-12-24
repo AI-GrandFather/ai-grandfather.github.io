@@ -3,29 +3,175 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fair Slice: Slice &amp; Cut Puzzle</title>
-<meta name="description" content="Fair Slice is a precision cutting puzzle game by Mian Muhammad Athar. Every level sets a new target. Cut it exactly.">
+<title>Cake Cut: Slice Puzzle Game for iPhone and iPad</title>
+<meta name="description" content="Cut cakes, pizzas and fruit in half, thirds and quarters, or into exact percentages. 1,000 puzzle levels, a daily puzzle and a story. Free on the App Store.">
+<link rel="canonical" href="https://ai-grandfather.github.io/fairslice/">
+<meta name="apple-itunes-app" content="app-id=6824897584">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-grandfather.github.io/fairslice/">
+<meta property="og:title" content="Cake Cut: Slice Puzzle Game">
+<meta property="og:description" content="Cut cakes, pizzas and fruit into exact shares. 1,000 levels and the story of Marzipan Lane.">
+<meta property="og:image" content="https://ai-grandfather.github.io/fairslice/app-icon.png">
+<link rel="icon" href="app-icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "VideoGame",
+    "MobileApplication"
+   ],
+   "name": "Cake Cut: Slice Puzzle Game",
+   "alternateName": [
+    "Cake Cut",
+    "Fair Slice",
+    "Fair Slice: Slice & Cut Puzzle"
+   ],
+   "url": "https://ai-grandfather.github.io/fairslice/",
+   "image": "https://ai-grandfather.github.io/fairslice/app-icon.png",
+   "description": "Cut cakes, pizzas and fruit into exact shares. 1,000 levels, a daily puzzle and the story of Marzipan Lane.",
+   "operatingSystem": "iOS, iPadOS",
+   "gamePlatform": [
+    "iPhone",
+    "iPad"
+   ],
+   "applicationCategory": "GameApplication",
+   "genre": [
+    "Puzzle",
+    "Casual"
+   ],
+   "playMode": "SinglePlayer",
+   "downloadUrl": "https://apps.apple.com/app/id6824897584",
+   "sameAs": [
+    "https://apps.apple.com/app/id6824897584"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Mian Muhammad Athar",
+    "url": "https://ai-grandfather.github.io/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Cake Cut the same game as Fair Slice?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Fair Slice was renamed Cake Cut: Slice Puzzle Game in version 2.0."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do you do in Cake Cut?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You draw one straight line to cut a cake, pizza, fruit or another object into the shares the level asks for, such as halves, thirds, quarters, or 30% and 70%. The game measures every piece and shows how exact the cut was."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many levels are there?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "1,000 levels in 50 chapters, plus a new daily puzzle, a weekly challenge and arcade modes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Cake Cut is free on the App Store for iPhone and iPad, with ads and optional in-app purchases."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account or the internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No account is needed. Progress is stored on your device, and levels can be played offline. Ads and purchases need a connection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it have a story?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Poppy reopens her grandmother's patisserie on Marzipan Lane. The coins and stars you earn restore the street, one shop at a time."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <style>
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#1a0f24;color:#ece4f2;padding:40px 20px;line-height:1.6}
-.container{max-width:700px;margin:0 auto;background:rgba(255,255,255,0.03);border:1px solid rgba(192,76,253,0.18);padding:40px;border-radius:16px}
-h1,h2{color:#c04cfd}h1{background:linear-gradient(90deg,#ff6fae,#c04cfd);-webkit-background-clip:text;background-clip:text;color:transparent}
-a{color:#ff8fc4;text-decoration:none}a:hover{text-decoration:underline}
-.box{margin:24px 0;padding:22px;border-radius:14px;background:rgba(192,76,253,0.08);border:1px solid rgba(192,76,253,0.22)}
-.badges span{display:inline-block;margin:6px 8px 6px 0;padding:10px 16px;border-radius:10px;background:#2b1a3a;border:1px solid rgba(255,111,174,0.35);color:#ffc2df}
-ul{padding-left:22px}.muted{color:#a993b8;font-size:.95em}
-footer{margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08);font-size:.95em}
-.app-icon { width: 150px; height: 150px; border-radius: 30px; border: 4px solid rgba(56,239,125,0.2); box-shadow: 0 15px 40px rgba(0,0,0,0.5); margin: 30px auto; display: block; }
+@font-face{font-family:Fredoka;src:url(assets/Fredoka.ttf);font-weight:300 700;font-display:swap}
+:root{--cream:#fff6e5;--berry:#c4245a;--ink:#43201f;--soft:#75504a;--blue:#2546b8;--line:#f0d9b8}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:400 1.06rem/1.6 system-ui,-apple-system,sans-serif}
+h1,h2,h3,.btn,summary{font-family:Fredoka,system-ui,sans-serif;font-weight:600;text-wrap:balance}
+.awning{height:44px;background:repeating-linear-gradient(90deg,var(--berry) 0 44px,#fff 44px 88px);border-bottom:4px solid #ffc83d}
+main,footer{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding:48px 0 40px}
+h1{font-size:clamp(2.2rem,6vw,3.7rem);line-height:1.05;margin:0 0 14px;color:var(--berry)}h1 span{display:block;color:var(--ink);font-size:.52em;margin-top:8px}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:0 0 12px;line-height:1.2}h3{margin:0 0 4px;font-size:1.2rem}
+p{margin:0 0 14px;max-width:62ch}.soft{color:var(--soft)}img{max-width:100%;height:auto;display:block}
+.btn{display:inline-block;background:#17823b;color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-size:1.15rem;box-shadow:0 4px 0 #0e5b28}.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.band{padding:36px 0;border-top:2px solid var(--line)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.pair>*{min-width:0}.cuts{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.cast{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}.cast img{height:190px;object-fit:contain;margin:0 auto 8px}.cast div{text-align:center}
+details{border-bottom:2px solid var(--line);padding:14px 0}summary{cursor:pointer;font-size:1.12rem}details p{margin:10px 0 0}
+footer{padding:28px 20px 44px;color:var(--soft);font-size:.96rem}a{color:var(--blue)}footer a{margin-right:14px;display:inline-block;padding:4px 0}
+@media(max-width:720px){.hero,.pair{grid-template-columns:1fr;gap:20px}.hero{padding-top:28px}.hero img{max-width:320px;margin:0 auto}.cast{gap:6px}.cast img{height:120px}}
 </style>
 </head>
 <body>
-<div class="container">
-<h1>Fair Slice: Slice &amp; Cut Puzzle</h1>
-<img src="app-icon.png" alt="Fair Slice: Slice &amp; Cut Puzzle App Icon" class="app-icon">
-<p><strong>Every level sets a new target. Cut it exactly.</strong></p>
-<p>Fair Slice is a precision cutting puzzle. Read the objective, draw one straight line and watch the pieces split apart with their real percentages: 15/85, 25/75, three shares and more. 1,000 levels across 50 chapters, a Daily Slice, a Weekly Challenge and a Perfect-Cut Album.</p>
-<div class="badges"><span>Download on the App Store (coming soon)</span><span>Get it on Google Play (coming soon)</span></div>
-<div class="box"><h2>Contact</h2><p>Developer: Mian Muhammad Athar<br>Email: <a href="mailto:atharmushtaq9@gmail.com">atharmushtaq9@gmail.com</a></p></div>
-<footer><a href="index.html">Fair Slice</a> &bull; <a href="privacy-policy.html">Privacy Policy</a> &bull; <a href="terms-of-use.html">Terms of Use</a> &bull; <a href="support.html">Support</a> &bull; <a href="data-deletion.html">Data Deletion</a> &bull; <a href="app-ads.txt">app-ads.txt</a> &bull; <a href="../index.html">AI Grandfather</a><p class="muted">&copy; 2026 Mian Muhammad Athar</p></footer>
+<div class="awning" role="presentation"></div>
+<main>
+<section class="hero">
+<div>
+<h1>Cake Cut <span>Slice Puzzle Game</span></h1>
+<p>One line, one cut. Split cakes, pizzas and fruit in half, in thirds, in quarters, or into exact percentages, and see how close you came.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6824897584">Get it on the App Store</a></p>
+<p class="soft">Free for iPhone and iPad, with ads and optional purchases. Called Fair Slice until version 2.0.</p>
 </div>
+<img src="assets/hero_fruit.webp" width="900" height="900" alt="A fruit tart with pineapple, mango, orange and berries on a blue cake stand">
+</section>
+<section class="band pair">
+<img src="assets/hero_pizzeria.webp" width="900" height="900" loading="lazy" alt="A pizza with melted cheese, basil and tomatoes" style="width:min(380px,100%);margin:0 auto">
+<ul class="cuts">
+<li><h3>1,000 levels in 50 chapters</h3>Start with simple halves. Later the pieces are uneven, and toppings count too.</li>
+<li><h3>A new puzzle every day</h3>The Daily Slice, a weekly challenge, and arcade modes for a quick round.</li>
+<li><h3>Your best cuts, kept</h3>Perfect cuts go into an album that you can look through and share.</li>
+</ul>
+</section>
+<section class="band">
+<h2>The story of Marzipan Lane</h2>
+<p>Poppy comes home to her grandmother’s closed patisserie. Every level helps to repair the street: a stall, a fountain, a whole square. Neighbours bring orders, and someone wants the lane for himself.</p>
+<div class="cast">
+<div><img src="assets/poppy_happy.webp" loading="lazy" alt="Poppy, a young baker in a pink hijab and apron"><h3>Poppy</h3></div>
+<div><img src="assets/nana_happy.webp" loading="lazy" alt="Nana, her grandmother, in a hijab"><h3>Nana</h3></div>
+<div><img src="assets/mateo_happy.webp" loading="lazy" alt="Mateo, who sells fruit at the market stall"><h3>Mateo</h3></div>
+</div>
+</section>
+<section class="band">
+<h2>Questions</h2>
+<details><summary>Is Cake Cut the same game as Fair Slice?</summary><p>Yes. Fair Slice was renamed Cake Cut: Slice Puzzle Game in version 2.0.</p></details>
+<details><summary>What do you do in Cake Cut?</summary><p>You draw one straight line to cut a cake, pizza, fruit or another object into the shares the level asks for, such as halves, thirds, quarters, or 30% and 70%. The game measures every piece and shows how exact the cut was.</p></details>
+<details><summary>How many levels are there?</summary><p>1,000 levels in 50 chapters, plus a new daily puzzle, a weekly challenge and arcade modes.</p></details>
+<details><summary>Is it free?</summary><p>Yes. Cake Cut is free on the App Store for iPhone and iPad, with ads and optional in-app purchases.</p></details>
+<details><summary>Do I need an account or the internet?</summary><p>No account is needed. Progress is stored on your device, and levels can be played offline. Ads and purchases need a connection.</p></details>
+<details><summary>Does it have a story?</summary><p>Yes. Poppy reopens her grandmother's patisserie on Marzipan Lane. The coins and stars you earn restore the street, one shop at a time.</p></details>
+</section>
+</main>
+<footer><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-use.html">Terms of Use</a><a href="support.html">Support</a><a href="data-deletion.html">Data Deletion</a><a href="../index.html">All games</a><p style="margin-top:12px">&copy; 2026 Mian Muhammad Athar</p></footer>
 </body>
 </html>
