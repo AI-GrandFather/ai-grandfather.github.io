@@ -104,3 +104,7 @@ body{font-size:16.500px}.wrap{width:calc(100% - 40px)}.stage{width:calc(100% - 1
 @media (max-width:480px){.how ol{grid-template-columns:1fr;gap:0}.how li{border-top:0;border-left:1px solid #cfd4df;padding:0 0 32px 26px}.how li:last-child{border-color:transparent;padding-bottom:0}.how li::before{left:-5px;top:7px}footer .wrap{grid-template-columns:1fr 1fr}.top nav a:not(.btn):nth-child(3){display:none}.open ul,form,.trust{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(max-width:350px){.top .name{white-space:nowrap;font-size:15px}.top .wrap{gap:10px}.top nav{gap:12px}}
+/* The whole card opens the game page; store buttons stay above it. */
+.game{position:relative}
+.info h3 a::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
+.game .stores a,.game .phone{position:relative;z-index:2}
