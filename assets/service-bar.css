@@ -1,5 +1,7 @@
-.ab-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;padding:9px max(20px,calc((100vw - 1180px)/2));background:#101512;color:#c9d2cc;font:500 14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+@view-transition{navigation:auto}
+.ab-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;padding:9px max(20px,calc((100vw - 1180px)/2));align-items:center;background:#14161f;color:#c9cedb;font:500 15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 .ab-bar a{color:#fff;text-decoration:none}
 .ab-bar a:hover,.ab-bar a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 .ab-bar-end{padding-top:16px;padding-bottom:16px}
 .ab-bar-end span a,.ab-bar-end>a{text-decoration:underline;text-underline-offset:3px}
+.ab-name{display:inline-flex;align-items:center;gap:9px;font-weight:700;letter-spacing:-.02em}
