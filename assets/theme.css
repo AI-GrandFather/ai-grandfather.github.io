@@ -7,3 +7,13 @@
 :root[data-theme=dark] .theme-switch:hover{background:#353a4a}:root[data-theme=dark] .theme-switch:focus-visible{outline-color:#8fa8ff}
 :root[data-theme=dark] .theme-switch .sun{display:block}:root[data-theme=dark] .theme-switch .moon{display:none}
 @media print{.theme-switch{display:none}}
+/* Touch screens: small links get a bigger area to tap. Nothing moves or looks different. */
+@media (pointer:coarse){
+:where(header,nav,footer) :where(a):not(.skip),:where(summary),:where(a.ab-name,a.brand,a.footer-link){position:relative}
+:where(header,nav,footer) a:not(.skip)::after,a.footer-link::after{content:"";position:absolute;inset:-10px -4px}
+summary::before{content:"";position:absolute;inset:-12px 0}
+/* iPhones zoom the whole page when a field's text is under 16px. */
+select,textarea,input:not([type=range]):not([type=checkbox]):not([type=radio]){font-size:16px!important}
+.fbtn{min-height:42px}
+input[type=range]{touch-action:pan-y}
+}
