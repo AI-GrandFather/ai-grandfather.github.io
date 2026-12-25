@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DealDossier Ops — Screen More Deals With Numbers You Can Trust</title>
+  <meta name="description" content="Turn a list of deals into clear one-page investment memos in minutes, with exact math and your own rules. For US search funds, private equity and commercial real estate." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="canonical" href="https://atharbuilds.com/deal-dossier/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://atharbuilds.com/deal-dossier/" />
+  <meta property="og:title" content="DealDossier Ops — Screen More Deals With Numbers You Can Trust" />
+  <meta property="og:description" content="Turn a list of deals into clear one-page investment memos in minutes, with exact math and your own rules. For US search funds, private equity and commercial real estate." />
+  <meta property="og:image" content="https://atharbuilds.com/deal-dossier/assets/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/assets/service-bar.css" />
+</head>
+<body>
+  <div class="ab-bar"><a href="/">&larr; Athar Builds</a><a href="/#services">All services</a></div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">DEALDOSSIER <span class="brand-accent">OPS</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#calculator">Calculator</a>
+        <a href="#sample-memo">Sample Memo</a>
+        <a href="#governance">Why Trust It</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="mailto:athar@atharbuilds.com?subject=DealDossier%20Ops%20enquiry" class="btn btn-gold btn-sm">Book Walkthrough</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">For Search Funds · Private Equity · Commercial Real Estate</p>
+          <h1>Screen More Deals.<br /><span class="text-gold">Trust Every Number.</span></h1>
+          <p class="hero-lead">
+            Your analysts spend hours typing seller documents into spreadsheets, only to find the deal can’t carry its debt. DealDossier checks every deal against your rules and gives you a one-page investment memo and a reply to the broker, ready for your review.
+          </p>
+          <div class="hero-actions">
+            <a href="mailto:athar@atharbuilds.com?subject=DealDossier%20Ops%20enquiry" class="btn btn-gold">Book a 20-Minute Walkthrough</a>
+            <a href="#sample-memo" class="btn btn-ghost">See a Sample Memo</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <div class="metric-val">1 page</div>
+              <div class="metric-label">Clear memo for every deal</div>
+            </div>
+            <div class="hero-metric">
+              <div class="metric-val">100%</div>
+              <div class="metric-label">Exact math, never AI guesses</div>
+            </div>
+            <div class="hero-metric">
+              <div class="metric-val">$0/mo</div>
+              <div class="metric-label">Required software fees</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="art-frame">
+            <img src="assets/hero.webp" srcset="assets/hero-640.webp 640w, assets/hero.webp 1280w" sizes="(max-width: 900px) 92vw, 600px" alt="Architectural obsidian marble and brushed champagne-gold geometric deal-flow sculpture" width="1280" height="720" />
+            <figcaption class="art-caption">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>EXAMPLE RUN &middot; 10 DEALS &middot; 5 PURSUE / 1 LOOK CLOSER / 4 PASS</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTLENECK STRIP -->
+    <section class="section section-ivory">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">The Problem</p>
+          <h2>Good deals go fast. Screening by hand slows you down.</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card card-ivory">
+            <div class="card-num">$120k+</div>
+            <h3>Analyst Cost per Year</h3>
+            <p>
+              Much of an analyst’s week goes into retyping broker documents and formatting memos for deals that were never going to work.
+            </p>
+          </article>
+          <article class="card card-ivory">
+            <div class="card-num">3.5 hrs</div>
+            <h3>To Screen One Deal by Hand</h3>
+            <p>
+              While you work through 15 listings, a faster buyer may already have an offer on the seller’s desk.
+            </p>
+          </article>
+          <article class="card card-ivory">
+            <div class="card-num">0%</div>
+            <h3>Room for AI Math Errors</h3>
+            <p>
+              Chatbots can get loan math wrong. You can’t put a guess in front of your investment committee or your lender.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CALCULATOR -->
+    <section id="calculator" class="section section-obsidian">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Savings Calculator</p>
+          <h2>How Much Time Could You Save?</h2>
+          <p class="section-sub">
+            Enter how many deals you look at and how long each one takes. This is an estimate that assumes 85% less screening time.
+          </p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls">
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="dealsPerMonth">Deals Screened / Month</label>
+                <output id="dealsPerMonthVal" for="dealsPerMonth" class="mono">40 deals</output>
+              </div>
+              <input id="dealsPerMonth" type="range" min="10" max="200" step="5" value="40" />
+              <div class="slider-bounds"><span>10 / mo</span><span>200 / mo</span></div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="hoursPerDeal">Manual Analyst Hours / Deal</label>
+                <output id="hoursPerDealVal" for="hoursPerDeal" class="mono">3.5 hrs</output>
+              </div>
+              <input id="hoursPerDeal" type="range" min="1" max="8" step="0.5" value="3.5" />
+              <div class="slider-bounds"><span>1.0 hr</span><span>8.0 hrs</span></div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="hourlyCost">Analyst Hourly Cost ($75–$160/hr)</label>
+                <output id="hourlyCostVal" for="hourlyCost" class="mono">$110 / hr</output>
+              </div>
+              <input id="hourlyCost" type="range" min="75" max="160" step="5" value="110" />
+              <div class="slider-bounds"><span>$75 / hr</span><span>$160 / hr</span></div>
+            </div>
+
+            <p class="calc-footnote">
+              Formula: Annual Hours Saved = Deals/mo &times; 12 &times; Hours/deal &times; 0.85.
+              Extra Deals Screened = Annual Hours Saved &divide; (Hours/deal &times; 0.15 post-automation review time).
+            </p>
+          </div>
+
+          <div class="calc-results" aria-live="polite">
+            <div class="result-card result-primary">
+              <div class="result-label">Annual Analyst Cost Saved</div>
+              <div id="outAnnualSavings" class="result-value mono">$157,080</div>
+              <div id="outPayback" class="result-sub">Payback on $5,000 setup: ~1.7 weeks</div>
+            </div>
+            <div class="result-row">
+              <div class="result-card">
+                <div class="result-label">Analyst Hours Saved / Yr</div>
+                <div id="outHoursSaved" class="result-value-sm mono">1,428 hrs</div>
+                <div class="result-sub">Free for live deals</div>
+              </div>
+              <div class="result-card">
+                <div class="result-label">Extra Deals Screened / Yr</div>
+                <div id="outExtraDeals" class="result-value-sm mono">+2,720 deals</div>
+                <div class="result-sub">With the same team</div>
+              </div>
+            </div>
+            <a href="mailto:athar@atharbuilds.com?subject=DealDossier%20Ops%20enquiry" class="btn btn-gold btn-full">Book a Walkthrough</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAMPLE 1-PAGE IC MEMO PREVIEW -->
+    <section id="sample-memo" class="section section-ivory">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">Example</p>
+          <h2>A Sample One-Page Investment Memo</h2>
+          <p class="section-sub-dark">
+            Every deal on your list gets a memo like this, a reply to the broker, and a line in your overview. The companies below are made up. Switch between them to see the three possible results.
+          </p>
+        </div>
+
+        <div class="memo-tabs" role="tablist" aria-label="Sample IC Memos">
+          <button class="memo-tab active" role="tab" aria-selected="true" data-deal="pursue">DD-001 · PURSUE (HVAC)</button>
+          <button class="memo-tab" role="tab" aria-selected="false" data-deal="diligence">DD-008 · LOOK CLOSER (Plumbing)</button>
+          <button class="memo-tab" role="tab" aria-selected="false" data-deal="pass">DD-004 · PASS (Logistics)</button>
+        </div>
+
+        <article class="memo-sheet" id="memoSheet">
+          <div class="memo-header">
+            <div>
+              <div class="memo-kicker">CONFIDENTIAL &middot; ONE-PAGE INVESTMENT MEMO</div>
+              <h3 id="memoTitle">Sunbelt Commercial HVAC Services</h3>
+              <p id="memoMeta" class="memo-meta">DD-001 &middot; HVAC Roll-Up (Operating) &middot; Dallas, TX &middot; Source: Broker listing</p>
+            </div>
+            <div class="memo-verdict-box">
+              <span id="memoBadge" class="verdict-badge verdict-pursue">PURSUE</span>
+              <div id="memoScore" class="memo-score mono">Score: 93 / 100</div>
+            </div>
+          </div>
+
+          <div class="memo-rationale" id="memoRationale">
+            Passes every rule. Cash flow covers the loan payments 2.17 times, with a low risk of losing key customers. Next step: sign the NDA.
+          </div>
+
+          <div class="memo-kpis">
+            <div class="memo-kpi">
+              <div class="mk-label">Asking Price</div>
+              <div id="mkAsk" class="mk-val mono">$4,800,000</div>
+              <div id="mkMult" class="mk-sub mono">3.87x EBITDA</div>
+            </div>
+            <div class="memo-kpi">
+              <div class="mk-label">EBITDA / SDE</div>
+              <div id="mkEbitda" class="mk-val mono">$1,240,000</div>
+              <div id="mkSde" class="mk-sub mono">20.0% margin &middot; SDE $1.39M</div>
+            </div>
+            <div class="memo-kpi">
+              <div class="mk-label">Debt Coverage (DSCR)</div>
+              <div id="mkDscr" class="mk-val mono">2.17x</div>
+              <div id="mkDebt" class="mk-sub mono">75% LTV @ 8.75% / 10yr</div>
+            </div>
+            <div class="memo-kpi">
+              <div class="mk-label">Yr-1 Cash-on-Cash</div>
+              <div id="mkCoc" class="mk-val mono">52.8%</div>
+              <div id="mkEquity" class="mk-sub mono">$1.20M purchase equity</div>
+            </div>
+          </div>
+
+          <div class="memo-bottom">
+            <div class="memo-col">
+              <h4>Warning Signs</h4>
+              <ul id="memoFlags" class="memo-list">
+                <li class="flag-ok"><strong>CLEAN:</strong> No warnings. Top customer 9%, Owner Dependency Low, 62% recurring maintenance revenue.</li>
+              </ul>
+            </div>
+            <div class="memo-col">
+              <h4>Next Steps</h4>
+              <ul id="memoActions" class="memo-list">
+                <li>Sign the NDA and ask for 3 years of tax returns and monthly results.</li>
+                <li>Review the reply to the broker (never sent without you).</li>
+                <li>Prepare a first offer based on the last 12 months of earnings.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GOVERNANCE & DETERMINISTIC MATH GUARANTEE -->
+    <section id="governance" class="section section-obsidian">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Why You Can Trust It</p>
+          <h2>Exact Math, Private Data, Your Decision</h2>
+          <p class="section-sub">
+            Made for people who answer to investors and lenders.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card card-dark">
+            <div class="card-tag mono">MATH</div>
+            <h3>No AI in the Numbers</h3>
+            <p>
+              Loan payments, debt coverage, margins and returns use fixed formulas you can check. The same deal gives the same answer every time.
+            </p>
+          </article>
+          <article class="card card-dark">
+            <div class="card-tag mono">PRIVACY</div>
+            <h3>On Your Own Computers</h3>
+            <p>
+              Seller documents, tax returns and your deal list are never uploaded to another company.
+            </p>
+          </article>
+          <article class="card card-dark">
+            <div class="card-tag mono">COST</div>
+            <h3>No Subscriptions</h3>
+            <p>
+              You own the system. No fee per analyst and no surprise bills.
+            </p>
+          </article>
+          <article class="card card-dark">
+            <div class="card-tag mono">CONTROL</div>
+            <h3>You Approve Every Email</h3>
+            <p>
+              Each deal comes with a reply to the broker: yes, a question, or a polite no. Nothing is sent until you approve it.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section section-ivory">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">Pricing</p>
+          <h2>Pay Once. Keep It.</h2>
+          <p class="section-sub-dark">
+            One setup price, plus optional monthly care as your needs change.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card price-featured">
+            <div class="price-badge">START HERE</div>
+            <h3>Complete Setup</h3>
+            <div class="price-amount mono">$5,000 <span class="price-term">one-time</span></div>
+            <p class="price-desc">
+              Running on your computers in 14 days. You own the system, the templates and the rules.
+            </p>
+            <ul class="price-list">
+              <li>Your own investment rules (SBA 7(a), conventional or real estate loans)</li>
+              <li>Automatic screening with clear warning signs</li>
+              <li>One-page memos with your branding, plus an overview of all deals</li>
+              <li>Broker replies written for your approval</li>
+              <li>60-minute training and a guide for your analysts</li>
+            </ul>
+            <a href="mailto:athar@atharbuilds.com?subject=DealDossier%20Ops%20enquiry" class="btn btn-gold btn-full">Schedule Implementation Call</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-badge price-badge-muted">OPTIONAL</div>
+            <h3>Monthly Care</h3>
+            <div class="price-amount mono">$2,000 <span class="price-term">/ month</span></div>
+            <p class="price-desc">
+              For active funds that add new industries, lenders or tools.
+            </p>
+            <ul class="price-list">
+              <li>Monthly updates to loan rates, lender rules and price multiples</li>
+              <li>New deal types, such as software companies or leased property</li>
+              <li>“What if” tests: lower sales or higher interest rates</li>
+              <li>Deals added automatically from your CRM or a folder</li>
+              <li>Reply within 24 hours. Cancel anytime</li>
+            </ul>
+            <a href="mailto:athar@atharbuilds.com?subject=DealDossier%20Ops%20enquiry" class="btn btn-outline-dark btn-full">Ask About Monthly Care</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-ivory-alt">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">Due Diligence</p>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How do we know the numbers are right?</summary>
+            <p>
+              AI never does the math. Every margin, multiple, loan payment and return comes from a fixed formula your analysts can check. The results still depend on the seller’s figures, so verify those as usual.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Does any confidential deal data leave our firm?</summary>
+            <p>
+              No. It runs on your own computers and doesn’t send your data anywhere.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Can we use different rules for different deal types?</summary>
+            <p>
+              Yes. During setup we add your own limits for each type: loan size and length, seller financing, reserves, and how much can depend on one customer.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>What if we don’t take the $2,000/mo care plan?</summary>
+            <p>
+              Everything keeps working at no cost. You own the system and the guide. Monthly care only adds new rules and support.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Will the system ever email a broker automatically?</summary>
+            <p>
+              Never. Every message is a draft for you to review and send from your own inbox.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section section-obsidian cta-band">
+      <div class="container cta-inner">
+        <p class="eyebrow">Ready to Upgrade Your Deal Desk?</p>
+        <h2>Bring five deals. See the results live.</h2>
+        <p class="section-sub">
+          In a 20-minute call we’ll screen five of your recent deals and show you the exact memos your team would get.
+        </p>
+        <a href="mailto:athar@atharbuilds.com?subject=DealDossier%20Ops%20enquiry" class="btn btn-gold">Book 20-Min Walkthrough</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-text">DEALDOSSIER <span class="brand-accent">OPS</span></div>
+        <p class="footer-note">Deal screening for search funds, private equity and commercial real estate.</p>
+      </div>
+      <div class="footer-right">
+        <span>No required monthly fees &middot; You own it</span>
+      </div>
+    </div>
+  </footer>
+  <div class="ab-bar ab-bar-end"><span>DealDossier Ops is a service by <a href="/">Mian Muhammad Athar</a></span><a href="mailto:athar@atharbuilds.com?subject=DealDossier%20Ops%20enquiry">athar@atharbuilds.com</a></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

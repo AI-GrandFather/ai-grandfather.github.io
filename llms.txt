@@ -1,4 +1,18 @@
-# AI Grandfather: mobile games by Mian Muhammad Athar
+# Athar Builds: apps and business systems by Mian Muhammad Athar
+
+> Fixed-price automation systems for US companies, and published mobile games. Contact for business: athar@atharbuilds.com
+
+## Services for US companies
+
+- [Level 4 Ops](https://atharbuilds.com/level4-ops/): weekly reports, intake and onboarding automated for recruiting and marketing agencies. $1,000 pilot, $3,500 full build, optional $1,250/month.
+- [RingBack AI](https://atharbuilds.com/ringback-ai/): AI receptionist and missed-call text-back for home services and dental. $1,500 setup, $450/month.
+- [SiteRevive Studio](https://atharbuilds.com/site-revive/): website rebuilt in 48 hours for local businesses. $1,800 flat, optional $250/month.
+- [CashPulse Ops](https://atharbuilds.com/cashpulse-ops/): follow-up on overdue invoices and quiet quotes. $1,500 setup, optional $400/month.
+- [RFPForge Ops](https://atharbuilds.com/rfp-forge/): RFP requirement checklists for construction and government contractors. $4,000 setup, optional $1,200/month.
+- [ChurnShield Ops](https://atharbuilds.com/churn-shield/): early warning of customer cancellations for software companies. $3,500 setup, optional $1,500/month.
+- [DealDossier Ops](https://atharbuilds.com/deal-dossier/): deal screening and one-page memos for search funds, private equity and real estate. $5,000 setup, optional $2,000/month.
+
+# Mobile games
 
 > Independent developer of casual puzzle games for iPhone, iPad and Android. This file lists every game with its current names, stores and official pages.
 

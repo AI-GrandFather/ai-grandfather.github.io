@@ -40,4 +40,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://ai-grandfather.github.io/sitemap.xml
+Sitemap: https://atharbuilds.com/sitemap.xml
