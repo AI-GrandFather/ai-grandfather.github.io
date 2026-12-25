@@ -34,6 +34,13 @@
     const v = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: .2 });
     $$('video').forEach(x => v.observe(x));
   }
+  // The form writes the email in the visitor's own mail app. Nothing is stored here.
+  $('#ask').addEventListener('submit', e => {
+    e.preventDefault(); const f = new FormData(e.target), v = k => (f.get(k) || '').trim();
+    const from = v('Company') ? v('Name') + ', ' + v('Company') : v('Name');
+    location.href = 'mailto:athar@atharbuilds.com?subject=' + encodeURIComponent('Project enquiry from ' + from) + '&body=' + encodeURIComponent('Hi Athar,\n\n' + v('Job') + '\n\n' + from);
+  });
+
   const copy = $('#copy');
   if (navigator.clipboard) { copy.hidden = false; copy.addEventListener('click', () => navigator.clipboard.writeText('athar@atharbuilds.com').then(() => { copy.textContent = 'Copied'; setTimeout(() => { copy.textContent = 'Copy address'; }, 2000); })); }
 })();

@@ -12,6 +12,10 @@
 - [ChurnShield Ops](https://atharbuilds.com/churn-shield/): early warning of customer cancellations for software companies. $3,500 setup, optional $1,500/month.
 - [DealDossier Ops](https://atharbuilds.com/deal-dossier/): deal screening and one-page memos for search funds, private equity and real estate. $5,000 setup, optional $2,000/month.
 
+## Open source
+
+- [GitHub](https://github.com/AI-GrandFather): 10 developer and security tools with zero dependencies and an MIT license, such as env-vault-doctor (finds leaked secrets in .env files), apk-ipa-xray (inspects iPhone and Android app files), git-archaeologist, mcp-sandbox-inspector, sqlite-time-machine and wirepeek.
+
 # Mobile games
 
 > Independent developer of casual puzzle games for iPhone, iPad and Android. This file lists every game with its current names, stores and official pages.
@@ -26,7 +30,6 @@
 - [Merge Jar](https://ai-grandfather.github.io/mergejar/): merge puzzle with a mystery story. App Store name: "Merge Jar: Mystery & Story". App Store: https://apps.apple.com/app/id6839603853
 - [Cake Cut](https://ai-grandfather.github.io/fairslice/): slicing puzzle. App Store name: "Cake Cut: Slice Puzzle Game", called "Fair Slice" until version 2.0. App Store: https://apps.apple.com/app/id6824897584
 - [Match Tales](https://ai-grandfather.github.io/matchtales/): matching puzzle, in preparation.
-- [FurrFind](https://ai-grandfather.github.io/furrfind/): app that identifies dog and cat breeds from photos.
 
 ## Cake Cut: Slice Puzzle Game (formerly Fair Slice)
 
@@ -64,23 +67,3 @@
 - Terms of use: https://ai-grandfather.github.io/terms-of-use.html
 - Support: https://ai-grandfather.github.io/support.html
 - Data deletion: https://ai-grandfather.github.io/data-deletion.html
-
-## FurrFind: AI Breed Identifier
-
-### About
-A high-accuracy utility application for iOS platforms built to perform computer vision breed matching analysis for domestic animals. Users can instantly photograph dogs or cats to parse precise historical lineage maps, trait indicators, and ancestral breed breakdowns. Developed by Mian Muhammad Athar.
-
-### Product Specifications
-* **Platform**: iOS (iPhone, iPad)
-* **Bundle ID**: com.athar.furrfind
-* **Price**: Free to Download
-* **Primary Category**: Utilities
-* **Secondary Category**: Education
-* **Visual Identity**: Clean emerald-tinted minimalist UI featuring low-latency camera analysis overlays.
-
-### Product Links
-* **Product Homepage**: https://ai-grandfather.github.io/furrfind/
-* **Support Link**: https://ai-grandfather.github.io/furrfind/support.html
-* **Privacy Link**: https://ai-grandfather.github.io/furrfind/privacy-policy.html
-* **Terms Link**: https://ai-grandfather.github.io/furrfind/terms-of-use.html
-* **Deletion Matrix Link**: https://ai-grandfather.github.io/furrfind/data-deletion.html
