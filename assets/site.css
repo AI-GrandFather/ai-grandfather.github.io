@@ -108,3 +108,6 @@ body{font-size:16.500px}.wrap{width:calc(100% - 40px)}.stage{width:calc(100% - 1
 .game{position:relative}
 .info h3 a::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
 .game .stores a,.game .phone{position:relative;z-index:2}
+.crateflow{background:#d9f0fa}
+.tradeslip{background:#d8f0e4}
+.phone img{display:block;width:100%;height:auto;aspect-ratio:9/17.500;object-fit:cover;object-position:top;border-radius:26px}

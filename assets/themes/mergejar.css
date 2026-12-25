@@ -3,6 +3,7 @@
 :root[data-theme=dark] body{background:var(--paper-bg);color:var(--ink-fg)}
 :root[data-theme=dark] a{color:inherit}
 :root[data-theme=dark] a:focus-visible,:root[data-theme=dark] button:focus-visible,:root[data-theme=dark] textarea:focus-visible,:root[data-theme=dark] select:focus-visible{outline:3px solid #a94563}
+:root[data-theme=dark] .brand{text-decoration:none;color:var(--ink-fg)}
 :root[data-theme=dark] .hero{background:#401128;color:var(--paper)}
 :root[data-theme=dark] .hero p{color:#ffd8c2}
 :root[data-theme=dark] .hero-art{box-shadow:0 17px 42px #22051966}
@@ -26,6 +27,3 @@
 :root[data-theme=dark] .faq details p{color:var(--muted-fg)}
 :root[data-theme=dark] .faq summary:focus-visible{outline:3px solid #a94563}
 :root[data-theme=dark] .shots small{color:var(--berry-fg)}
-:root[data-theme=dark] .brand{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:#fff3e4}
-:root[data-theme=dark] .brand img{width:39px;height:46px;object-fit:cover;object-position:left}
-:root[data-theme=dark] .brand::after{content:"Merge Jar";content:"Merge Jar" / "";font:700 1.55rem/1 Fredoka,system-ui,sans-serif;letter-spacing:-.02em}

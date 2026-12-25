@@ -116,7 +116,7 @@
       const td = document.createElement("td");
       td.colSpan = 5;
       td.style.color = "#64748b";
-      td.textContent = "No sample clauses match the current filter combination.";
+      td.textContent = "No requirements match these filters.";
       tr.appendChild(td);
       matrixBody.appendChild(tr);
       return;

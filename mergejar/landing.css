@@ -12,7 +12,7 @@
 .worlds figure:nth-child(2) {background:#f9d8e3}
 .worlds figure:nth-child(3) {background:#d9ebef}
 .worlds img {display:block;max-width:100%;height:clamp(70px,15vw,150px);object-fit:contain;margin:auto}
-.worlds figcaption {font:700 clamp(.88rem,2.4vw,1.24rem) Fredoka,system-ui,sans-serif;margin-top:6px}
+.worlds figcaption {font:700 clamp(.88rem,2.4vw,1.24rem) Geist,system-ui,sans-serif;margin-top:6px}
 .faq details {border-bottom:1px solid var(--line);padding:13px 0}
 .faq summary {font-weight:700;cursor:pointer}
 .faq details p {margin:8px 0 2px;color:var(--muted)}
@@ -21,6 +21,6 @@
 .shots {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:20px}
 .shots figure {margin:0;text-align:center}
 .shots img {display:block;width:100%;height:auto;border-radius:16px}
-.shots figcaption {font:700 1.05rem Fredoka,system-ui,sans-serif;margin-top:9px}
-.shots small {display:block;font:600 .82rem system-ui,sans-serif;color:var(--berry)}
+.shots figcaption {font:700 1.05rem Geist,system-ui,sans-serif;margin-top:9px}
+.shots small {display:block;font:600 .82rem Geist,system-ui,sans-serif;color:var(--berry)}
 @media(max-width:760px){.shots {grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px}.shots figure {scroll-snap-align:start}}

@@ -29,7 +29,12 @@
 - [Block Crush](https://atharbuilds.com/blockcrush/): block puzzle. Listed as "Block Crush: Classic Puzzle" on the App Store and on Google Play. App Store: https://apps.apple.com/app/id6755646573, Google Play: https://play.google.com/store/apps/details?id=com.blockcrush.flutter
 - [Merge Jar](https://ai-grandfather.github.io/mergejar/): merge puzzle with a mystery story. App Store name: "Merge Jar: Mystery & Story". App Store: https://apps.apple.com/app/id6839603853
 - [Cake Cut](https://ai-grandfather.github.io/fairslice/): slicing puzzle. App Store name: "Cake Cut: Slice Puzzle Game", called "Fair Slice" until version 2.0. App Store: https://apps.apple.com/app/id6824897584
+- [CrateFlow](https://atharbuilds.com/crateflow/): fruit crate sorting puzzle, "CrateFlow: Fruit Sort Puzzle". Coming soon to iPhone and iPad.
 - [Returns Dept.](https://atharbuilds.com/returns-dept/): coming soon to iPhone and iPad.
+
+## Business app
+
+- [TradeSlip](https://atharbuilds.com/tradeslip/): receipts, signed estimates, invoices and federal tax estimates for US contractors, tradespeople and freelancers. Coming soon to iPhone and iPad.
 
 ## Cake Cut: Slice Puzzle Game (formerly Fair Slice)
 

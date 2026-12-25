@@ -61,7 +61,7 @@
     weeklyHoursEl.textContent = weeklyReclaimedHours.toFixed(1) + " hrs/wk";
     monthlyHoursEl.textContent = monthlyReclaimedHours + " hrs/month returned to client work";
     annualDollarsEl.textContent = currencyFmt.format(annualDollars) + " / yr";
-    weeklyDollarsEl.textContent = currencyFmt.format(weeklyDollars) + " / week in reclaimed team time";
+    weeklyDollarsEl.textContent = currencyFmt.format(weeklyDollars) + " / week of team time saved";
     paybackDaysEl.textContent = formatPayback(pilotPaybackDays);
     corePaybackEl.textContent =
       "$3,500 Full Build pays back in ~" + formatPayback(corePaybackDays);
@@ -98,37 +98,37 @@
     {
       level: 1,
       name: "All Manual",
-      summary: "Almost everything is still done by hand—copy-pasting, forwarding emails, and pulling reports manually. Automating just one chore will pay off fast.",
+      summary: "Almost everything is still done by hand: copying data, forwarding emails and building reports. Automating just one job can pay off fast.",
       pkg: "$1,000 5-Day Pilot",
-      why: "Start with 1 painful weekly chore in 5 days so you see real hours saved before committing to more.",
+      why: "Start with 1 weekly job. In 5 days you see the hours it saves, before you decide on more.",
     },
     {
       level: 2,
       name: "One-Off AI Help",
-      summary: "Your team uses AI here and there, but your best people still spend hours every week moving data between inboxes, spreadsheets, and client updates.",
+      summary: "Your team uses AI now and then, but your best people still spend hours each week moving data between inboxes, spreadsheets and client updates.",
       pkg: "$1,000 5-Day Pilot",
-      why: "Automate 1 core workflow in 5 days, then roll into the $3,500 Full Build once your team sees it working.",
+      why: "Automate 1 main workflow in 5 days. Move to the $3,500 Full Build once your team sees it working.",
     },
     {
       level: 3,
       name: "Babysitting Tools",
-      summary: "You have a few templates or basic Zaps, but they break quietly and someone still has to babysit them every week.",
+      summary: "You have a few templates or simple Zaps, but they break without warning and someone has to watch them every week.",
       pkg: "$3,500 Full Build (3 Workflows)",
-      why: "Replace fragile workarounds with 3 reliable, monitored workflows you own outright—with zero monthly software fees.",
+      why: "Replace them with 3 reliable workflows that you own, with no monthly software fees.",
     },
     {
       level: 4,
       name: "Hands-Free Ops",
-      summary: "Your main workflows already run reliably in the background. The next win is connecting departments and adding instant safety alerts.",
+      summary: "Your main workflows already run well on their own. The next step is to connect your teams and add alerts.",
       pkg: "$3,500 Full Build + $1,250/mo Support",
-      why: "Connect intake, reporting, and onboarding end-to-end with ongoing care and new workflows every month.",
+      why: "Connect intake, reports and onboarding, with monthly care and new workflows each month.",
     },
     {
       level: 5,
       name: "Connected Autopilot",
-      summary: "Your agency already runs smoothly with reliable, owned automations. Keep your edge by maintaining connections as you add clients.",
+      summary: "Your agency already runs well on automations you own. Keep them working as you add clients.",
       pkg: "$1,250/mo Optional Support",
-      why: "Keep your connected apps, summaries, and alert checks running smoothly as your agency grows.",
+      why: "Keep your apps, summaries and alerts working as your agency grows.",
     },
   ];
 

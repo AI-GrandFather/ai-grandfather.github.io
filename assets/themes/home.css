@@ -126,6 +126,8 @@
 @media (max-width:640px){:root[data-theme=dark] .side{border-left:0;border-top:1px solid var(--line-bd)}}
 @media (max-width:480px){:root[data-theme=dark] .how li{border-top:0;border-left:1px solid #31353e}}
 @media (max-width:480px){:root[data-theme=dark] .how li:last-child{border-color:transparent}}
+:root[data-theme=dark] .crateflow{background:#0d1f26}
+:root[data-theme=dark] .tradeslip{background:#10231b}
 :root[data-theme=dark] .btn.ghost,:root[data-theme=dark] .btn.ghost:hover{color:#fff}
 :root[data-theme=dark] .btn.ghost{background:none}
 :root[data-theme=dark] .btn.ghost:hover{background:#262a36}

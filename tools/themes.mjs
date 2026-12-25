@@ -145,7 +145,7 @@ export function convert(css, name, force) {
   return { css: out.join("\n") + (FIXES[name] ? `\n${FIXES[name].join("\n")}` : ""), native, own: false };
 }
 
-const pages = fs.readdirSync(ROOT, { recursive: true }).filter((f) => f.endsWith(".html") && !/^(dist|docs|tools|node_modules)\//.test(f) && !f.startsWith("google")).sort();
+const pages = fs.readdirSync(ROOT, { recursive: true }).filter((f) => f.endsWith(".html") && !/^(dist|docs|tools|node_modules|matchtales)\//.test(f) && !f.startsWith("google")).sort();
 const done = new Map(); let count = 0;
 fs.rmSync(path.join(ROOT, "assets/themes"), { recursive: true, force: true }); fs.mkdirSync(path.join(ROOT, "assets/themes"));
 for (const page of pages) {

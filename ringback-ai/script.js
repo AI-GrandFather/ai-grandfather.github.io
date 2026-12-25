@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  // 1. Missed-Call Revenue Leak Calculator
+  // 1. Missed-Call Revenue Calculator
   const missedCallsEl = document.getElementById("missedCalls");
   const avgJobValueEl = document.getElementById("avgJobValue");
   const closeRateEl = document.getElementById("closeRate");
@@ -327,8 +327,8 @@
         "- **Callers Who Become Customers:**  " + closeRatePct + "%",
         "",
         "## Revenue Leak & Recovery Math",
-        "- **Monthly Revenue Leaking to Voicemail:** " + fmtUsd(monthlyLeak),
-        "- **Annual Lost Revenue (12 Months):** " + fmtUsd(annualLeak),
+        "- **Revenue Lost per Month to Voicemail:** " + fmtUsd(monthlyLeak),
+        "- **Revenue Lost per Year (12 Months):** " + fmtUsd(annualLeak),
         "- **Est. Monthly Recovery (65% Capture):** " + fmtUsd(monthlyRecovery),
         "- **$1,500 Setup Payback Period:** " + paybackDays + (paybackDays === 1 ? " day" : " days") + " (≈ " + paybackJobs + (paybackJobs === 1 ? " recovered job)" : " recovered jobs)"),
         "",
