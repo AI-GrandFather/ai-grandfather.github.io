@@ -16,13 +16,13 @@
 
 > Independent developer of casual puzzle games for iPhone, iPad and Android. This file lists every game with its current names, stores and official pages.
 
-- Contact: atharmushtaq9@gmail.com
+- Contact: athar@atharbuilds.com
 - Developer on the App Store: https://apps.apple.com/developer/id1855235014
-- Website: https://ai-grandfather.github.io/
+- Website: https://atharbuilds.com/
 
 ## Games
 
-- [Block Crush](https://ai-grandfather.github.io/): block puzzle. Listed as "Block Crush: Block Puzzle Game" on the App Store and as "Block Crush: Classic Puzzle" on Google Play. It is the same game. App Store: https://apps.apple.com/app/id6755646573, Google Play: https://play.google.com/store/apps/details?id=com.blockcrush.flutter
+- [Block Crush](https://atharbuilds.com/blockcrush/): block puzzle. Listed as "Block Crush: Classic Puzzle" on the App Store and on Google Play. App Store: https://apps.apple.com/app/id6755646573, Google Play: https://play.google.com/store/apps/details?id=com.blockcrush.flutter
 - [Merge Jar](https://ai-grandfather.github.io/mergejar/): merge puzzle with a mystery story. App Store name: "Merge Jar: Mystery & Story". App Store: https://apps.apple.com/app/id6839603853
 - [Cake Cut](https://ai-grandfather.github.io/fairslice/): slicing puzzle. App Store name: "Cake Cut: Slice Puzzle Game", called "Fair Slice" until version 2.0. App Store: https://apps.apple.com/app/id6824897584
 - [Match Tales](https://ai-grandfather.github.io/matchtales/): matching puzzle, in preparation.
@@ -37,6 +37,16 @@
 - Good for: people who like cake games, slicing games, fraction and percentage practice, and short relaxing puzzles.
 - Privacy policy: https://ai-grandfather.github.io/fairslice/privacy-policy.html
 - Support: https://ai-grandfather.github.io/fairslice/support.html
+
+## Merge Jar in detail
+
+- Goal: two games in one app. In the village, merge bread, fruit and flowers, serve neighbours and use stars to repair the village and uncover Gran's secret. In the jar, drop and merge pieces into bigger ones.
+- Jar modes: Classic (endless), Adventure (orders level by level) and Order Rush (orders before the jar overflows). Classic sets include fruit, vegetables, cakes, gems, cars and ocean animals.
+- Places in the story: Market Square, Mill Lane, Orchard Stand, Jam & Juice Bar, Grand Boutique.
+- Platforms: iPhone and iPad. Languages: 14.
+- Price: free with ads and optional purchases. Plays offline.
+- Good for: people who like cozy merge games, fruit drop puzzles and light mystery stories.
+- App Store: https://apps.apple.com/app/id6839603853
 
 ## Block Crush in detail
 
