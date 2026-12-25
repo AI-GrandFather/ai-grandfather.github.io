@@ -16,159 +16,57 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/site.css">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#eef0f4">
-  <script src="/assets/home.js" defer></script>
+  <meta name="theme-color" content="#ffffff">
+  <script src="/assets/site.js" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://atharbuilds.com/#site", "name": "Athar Builds", "url": "https://atharbuilds.com/", "publisher": {"@id": "https://atharbuilds.com/#athar"}}, {"@type": "Person", "@id": "https://atharbuilds.com/#athar", "name": "Mian Muhammad Athar", "url": "https://atharbuilds.com/", "email": "mailto:athar@atharbuilds.com", "jobTitle": "Software developer", "image": "https://atharbuilds.com/assets/apple-touch-icon.png", "sameAs": ["https://apps.apple.com/developer/id1855235014"], "knowsAbout": ["Business process automation", "AI receptionists", "Website redesign", "Mobile puzzle games"]}, {"@type": "MobileApplication", "name": "Block Crush: Classic Puzzle", "description": "Block puzzle on an 8x8 board with Classic, Mosaic Quest and Adventure modes and 11 more puzzles such as Sudoku, Water Sort and Mahjong. Plays offline.", "applicationCategory": "GameApplication", "operatingSystem": "iOS, Android", "url": "https://atharbuilds.com/blockcrush/", "author": {"@id": "https://atharbuilds.com/#athar"}, "installUrl": "https://apps.apple.com/app/id6755646573", "sameAs": ["https://apps.apple.com/app/id6755646573", "https://play.google.com/store/apps/details?id=com.blockcrush.flutter"], "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}}, {"@type": "MobileApplication", "name": "Merge Jar: Mystery & Story", "description": "Merge game with a village mystery story and a fruit drop puzzle with Classic, Adventure and Order Rush modes. Plays offline.", "applicationCategory": "GameApplication", "operatingSystem": "iOS", "url": "https://atharbuilds.com/mergejar/", "author": {"@id": "https://atharbuilds.com/#athar"}, "installUrl": "https://apps.apple.com/app/id6839603853", "sameAs": ["https://apps.apple.com/app/id6839603853"], "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}}]}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div class="wrap"><a class="name" href="/"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="currentColor"><path d="M23 7h11.500L18.200 57H3.500z"/><path d="M41 7H29.500l16.300 50H60.500z"/></g><path fill="#ffc52e" d="M27.600 34h8.800l3.700 11H23.900z"/></svg>Athar Builds</a>
+    <nav aria-label="Main"><a href="#services">Services</a><a href="#games">Games</a><a href="#about">About</a><a class="btn small" href="#contact">Contact</a></nav></div></header>
   <main id="main">
-    <section class="hero">
-      <header class="top"><a class="name" href="/"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="currentColor"><path d="M23 7h11.500L18.200 57H3.500z"/><path d="M41 7H29.500l16.300 50H60.500z"/></g><path class="drop" d="M27.600 34h8.800l3.700 11H23.900z"/></svg>Athar Builds</a>
-        <nav aria-label="Main"><a href="#services">Services</a><a href="#games">Games</a><a href="#about">About</a><a class="mail" href="#contact">Contact</a></nav></header>
-      <div class="lead">
-        <h1><span class="ln"><span>Work piles up.</span></span> <span class="ln"><span>I clear it<i class="dot" aria-hidden="true"></i></span></span></h1>
-        <div class="intro"><p>I’m Mian Muhammad Athar. I build systems that take repeat work off US companies’ hands, and puzzle games people play for fun.</p>
-        <p class="cta"><a class="btn" href="#services">See services and prices</a><a class="link" href="#games">Play my games</a></p></div>
-      </div>
-      <canvas id="pile" aria-hidden="true"></canvas>
-      <p class="hint"><span id="hint">Move and click to drop a block. Fill the row to clear it.</span> <output id="count" hidden></output></p>
+    <section class="hero wrap">
+      <h1><span>Work piles up.</span> I clear it.</h1>
+      <div class="intro"><p>I’m Mian Muhammad Athar. I build systems that take repeat work off US companies’ hands, and puzzle games people play for fun.</p>
+      <p class="cta"><a class="btn" href="#services">See services and prices</a><a class="btn quiet" href="#games">Play my games</a></p></div>
+    </section>
+    <section class="stage" aria-label="A look inside the seven services">
+      <div class="app"><div class="tabs"><div class="list" role="tablist" aria-label="Services" aria-orientation="vertical"><button type="button" role="tab" id="t-ringback" aria-controls="p-ringback" aria-selected="true"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3.500h3l1.500 4-2 1.300a9 9 0 0 0 4.700 4.700l1.300-2 4 1.500v3a1 1 0 0 1-1 1A12.500 12.500 0 0 1 3 4.500a1 1 0 0 1 1-1z"/></svg><span>RingBack AI</span></button><button type="button" role="tab" id="t-cashpulse" aria-controls="p-cashpulse" aria-selected="false" tabindex=-1><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.500h10v15l-2.500-1.700L10 17.500l-2.500-1.700L5 17.500zM8 7h4M8 10.500h4"/></svg><span>CashPulse Ops</span></button><button type="button" role="tab" id="t-siterevive" aria-controls="p-siterevive" aria-selected="false" tabindex=-1><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.500 4.500h15v11h-15zM2.500 8h15M5 6.250h.01"/></svg><span>SiteRevive Studio</span></button><button type="button" role="tab" id="t-level4" aria-controls="p-level4" aria-selected="false" tabindex=-1><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17h14M5.500 14v-4M10 14V4M14.500 14V7.500"/></svg><span>Level 4 Ops</span></button><button type="button" role="tab" id="t-rfpforge" aria-controls="p-rfpforge" aria-selected="false" tabindex=-1><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.500l1.500 1.500L7 4M3 13.500L4.500 15 7 12M10.500 5.500h6.500M10.500 13.500h6.500"/></svg><span>RFPForge Ops</span></button><button type="button" role="tab" id="t-churnshield" aria-controls="p-churnshield" aria-selected="false" tabindex=-1><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.500 10.500h3.500l2-5.500 4 10 2-4.500h3.500"/></svg><span>ChurnShield Ops</span></button><button type="button" role="tab" id="t-dealdossier" aria-controls="p-dealdossier" aria-selected="false" tabindex=-1><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.500 5.500h5l1.500 2h8.500v8.500h-15z"/></svg><span>DealDossier Ops</span></button></div><p class="note">Example data<button type="button" id="tour" hidden>Pause</button></p></div><div class="panes"><div role="tabpanel" id="p-ringback" aria-labelledby="t-ringback" class="pane ringback on"><div class="col"><h3>Calls today</h3><ul class="rows"><li class=sel><span><b>Water heater leak</b><small>9:12 PM, missed</small></span><em class="ok">Booked</em></li><li><span><b>AC tune-up</b><small>4:40 PM, answered</small></span><em class="ok">Booked</em></li><li><span><b>Price question</b><small>2:05 PM, answered</small></span><em class="">Answered</em></li><li><span><b>Blocked drain</b><small>11:31 AM, missed</small></span><em class="ok">Booked</em></li><li><span><b>Change of time</b><small>8:57 AM, answered</small></span><em class="">Moved</em></li></ul></div><div class="col side"><h3>Water heater leak <small>Texted back in 12 seconds</small></h3><div class="chat"><p class="out">Hi, sorry we missed you! What’s wrong?</p><p>Water heater is leaking</p><p class="out">We can come at 8 tomorrow. Is that OK?</p><p>Yes please</p></div><p class="card done"><b>Tomorrow, 8:00 AM</b>Added to your calendar</p></div></div><div role="tabpanel" id="p-cashpulse" aria-labelledby="t-cashpulse" class="pane cashpulse"><div class="col"><h3>Owed to you <small>$31,150 in total</small></h3><ul class="rows money"><li class=sel><span><b>Kitchen remodel</b><small>Invoice 1042</small></span><i>$8,400</i><em class="bad">47 days late</em></li><li><span><b>Deck repair</b><small>Invoice 1047</small></span><i>$3,150</i><em class="warn">33 days late</em></li><li><span><b>Roof repair</b><small>Invoice 1051</small></span><i>$12,900</i><em class="warn">21 days late</em></li><li><span><b>Garage door</b><small>Quote 208</small></span><i>$6,700</i><em class="">No answer</em></li></ul></div><div class="col side"><h3>Follow-up <small>Waiting for your OK</small></h3><div class="letter"><p>Hi Dana,</p><p>Invoice 1042 for $8,400 is now 47 days past due. Could you tell me when to expect it?</p><p>If something is wrong with the invoice, reply here and I’ll fix it today.</p></div><p class="acts"><span class="fake main">Approve and send</span><span class="fake">Edit</span></p></div></div><div role="tabpanel" id="p-siterevive" aria-labelledby="t-siterevive" class="pane siterevive"><div class="compare" id="compare"><div class="new"><p class="nb"><b>Hill Street Roofing</b><span class="fake main">Call now</span></p><p class="big">Leaking roof? We’ll be there today.</p><p class="sub">Free visit and a written price before any work starts.</p><div class="tiles"><i></i><i></i><i></i></div></div><div class="old" aria-hidden="true"><b>WELCOME TO OUR WEBSITE!!!</b><span></span><span></span><span></span><u>Click here for our phone number</u><span></span><span></span><span></span></div><div class="bar" aria-hidden="true"></div><input type="range" min="0" max="100" value="46" aria-label="Compare the old website with the new one"></div></div><div role="tabpanel" id="p-level4" aria-labelledby="t-level4" class="pane level4"><div class="col"><h3>Monday, 7:00 AM</h3><ul class="rows"><li class=sel><span><b>Dental group</b><small>Weekly report</small></span><em class="ok">Ready</em></li><li><span><b>Law firm</b><small>Weekly report</small></span><em class="ok">Ready</em></li><li><span><b>Gym chain</b><small>Weekly report</small></span><em class="warn">Needs your look</em></li><li><span><b>Two new candidates</b><small>Sorted and scored</small></span><em class="ok">Ready</em></li><li><span><b>New client</b><small>Welcome pack and folders</small></span><em class="ok">Ready</em></li></ul></div><div class="col side"><h3>Dental group <small>Last seven weeks</small></h3><div class="bars" aria-hidden="true"><i style="--h:41%"></i><i style="--h:52%"></i><i style="--h:47%"></i><i style="--h:63%"></i><i style="--h:58%"></i><i style="--h:83%"></i><i style="--h:100%"></i></div><dl><div><dt>New leads</dt><dd>46</dd></div><div><dt>Week before</dt><dd>38</dd></div><div><dt>Cost per lead</dt><dd>$31</dd></div></dl></div></div><div role="tabpanel" id="p-rfpforge" aria-labelledby="t-rfpforge" class="pane rfpforge"><div class="col paper" aria-hidden="true"><h3>City works RFP <small>200 pages</small></h3><div class="page"><i style="--w:60%"></i><i style="--w:96%"></i><i class=hit style="--w:88%"></i><i style="--w:92%"></i><i style="--w:70%"></i><i class=hit style="--w:94%"></i><i style="--w:90%"></i><i style="--w:97%"></i><i style="--w:64%"></i><i class=hit style="--w:91%"></i><i style="--w:95%"></i><i style="--w:58%"></i><i class=hit style="--w:86%"></i><i style="--w:93%"></i><i style="--w:72%"></i></div></div><div class="col side"><h3>42 requirements <small>37 met, 4 to prepare, 1 missing</small></h3><ul class="rows"><li><span><b>Insurance of $2M</b><small>Page 18</small></span><em class="ok">Met</em></li><li><span><b>Monthly progress report</b><small>Page 47</small></span><em class="ok">Met</em></li><li><span><b>Three past projects</b><small>Page 92</small></span><em class="warn">To prepare</em></li><li><span><b>Local license</b><small>Page 131</small></span><em class="bad">Missing</em></li></ul><p class="card">Bid only if you can get the local license in time.</p></div></div><div role="tabpanel" id="p-churnshield" aria-labelledby="t-churnshield" class="pane churnshield"><div class="col"><h3>Accounts to watch</h3><ul class="rows"><li class=sel><span><b>Account 114</b><small>Renews in 75 days</small></span><svg class="spark bad" viewBox="0 0 90 26" aria-hidden="true"><path d="M2 5C20 3 30 8 44 11S68 21 88 23"/></svg></li><li><span><b>Account 087</b><small>Renews in 81 days</small></span><svg class="spark warn" viewBox="0 0 90 26" aria-hidden="true"><path d="M2 8C18 6 34 9 50 12S74 15 88 17"/></svg></li><li><span><b>Account 203</b><small>Renews in 64 days</small></span><svg class="spark ok" viewBox="0 0 90 26" aria-hidden="true"><path d="M2 14C20 16 36 10 52 12S74 8 88 7"/></svg></li><li><span><b>Account 156</b><small>Renews in 90 days</small></span><svg class="spark ok" viewBox="0 0 90 26" aria-hidden="true"><path d="M2 18C22 15 38 16 54 11S76 7 88 4"/></svg></li></ul></div><div class="col side"><h3>Account 114 <small>Logins are down by half</small></h3><svg class="line" viewBox="0 0 400 130" aria-hidden="true"><path class="g" d="M0 20H400M0 65H400M0 110H400"/><path class="l" pathLength="1" d="M0 26C60 20 90 34 140 30S214 44 250 68s70 36 150 40"/><circle cx="250" cy="68" r="6"/></svg><div class="letter"><p>Hi Sam, I noticed your team is using the reports less this month. Is something in the way? I have 15 minutes on Thursday.</p></div><p class="acts"><span class="fake main">Approve and send</span><span class="fake">Edit</span></p></div></div><div role="tabpanel" id="p-dealdossier" aria-labelledby="t-dealdossier" class="pane dealdossier"><div class="col"><h3>50 deals checked</h3><ul class="rows"><li class=sel><span><b>Deal 48</b><small>Commercial cleaning</small></span><em class="ok">Fits your rules</em></li><li><span><b>Deal 12</b><small>Print shop</small></span><em class="">Price too high</em></li><li><span><b>Deal 27</b><small>Parts supplier</small></span><em class="">One big customer</em></li><li><span><b>Deal 31</b><small>Garden centre</small></span><em class="">Falling sales</em></li><li><span><b>Deal 44</b><small>Trucking</small></span><em class="">Too much debt</em></li></ul></div><div class="col side"><h3>Deal 48 <small>One-page memo</small></h3><dl class="memo"><div><dt>Asking price</dt><dd>$2.4M</dd></div><div><dt>Yearly profit</dt><dd>$620K</dd></div><div><dt>Price to profit</dt><dd>3.9x</dd></div><div><dt>Biggest customer</dt><dd>9% of sales</dd></div></dl><p class="card done"><b>Worth a call</b>All four of your rules are met</p></div></div></div></div>
     </section>
 
-    <section id="services" class="services">
-      <div class="open"><h2>Seven jobs I can take off your desk</h2><p>Each one has a fixed price, and you see it before we talk. The screens below use made-up examples.</p></div>
-      <div class="stack">
-        <nav class="pick" aria-label="Services"><a class="red" href="#ringback"><span>RingBack AI</span></a><a class="green" href="#cashpulse"><span>CashPulse</span></a><a class="orange" href="#siterevive"><span>SiteRevive</span></a><a class="blue" href="#level4"><span>Level 4</span></a><a class="purple" href="#rfpforge"><span>RFPForge</span></a><a class="teal" href="#churnshield"><span>ChurnShield</span></a><a class="yellow" href="#dealdossier"><span>DealDossier</span></a></nav>
-        <i class="at" id="ringback"></i>
-        <article class="panel red">
-          <div class="say">
-            <p class="for"><strong>RingBack AI</strong><span>Home services and dental</span></p>
-            <h3>You missed the call. You didn’t lose the job.</h3>
-            <p class="what">Answers the calls you can’t take, texts the caller back within 15 seconds and puts the visit on your calendar.</p>
-            <p class="cost"><strong>$1,500</strong> to set up, then $450 a month</p>
-            <a class="go" href="/ringback-ai/">See how RingBack works</a>
-          </div>
-          <div class="demo" aria-hidden="true"><div class="phone">
-  <p class="k call" style="--d:0s">Missed call <span>9:12 PM</span></p>
-  <p class="k out" style="--d:0.7s">Hi, sorry we missed you! What’s wrong?</p>
-  <p class="k in" style="--d:1.6s">Water heater is leaking</p>
-  <p class="k out" style="--d:2.4s">We can come at 8 tomorrow. OK?</p>
-  <p class="k in" style="--d:3.2s">Yes please</p>
-  <p class="k booked" style="--d:3.9s">Booked for 8:00 AM</p></div></div>
-        </article>
-        <i class="at" id="cashpulse"></i>
-        <article class="panel green">
-          <div class="say">
-            <p class="for"><strong>CashPulse Ops</strong><span>Contractors, freight brokers and agencies</span></p>
-            <h3>Get paid without the awkward emails.</h3>
-            <p class="what">Shows who owes you and writes every follow-up. You read it, you approve it, it goes out.</p>
-            <p class="cost"><strong>$1,500</strong> once. Care plan is optional</p>
-            <a class="go" href="/cashpulse-ops/">See how CashPulse works</a>
-          </div>
-          <div class="demo" aria-hidden="true"><div class="ledger"><p style="--d:0.0s"><b>Invoice 1042</b><span>$8,400</span><em><i>47 days late</i><i>Reminder ready</i></em></p><p style="--d:0.5s"><b>Invoice 1047</b><span>$3,150</span><em><i>33 days late</i><i>Reminder ready</i></em></p><p style="--d:1.0s"><b>Invoice 1051</b><span>$12,900</span><em><i>21 days late</i><i>Reminder ready</i></em></p><p style="--d:1.5s"><b>Quote 208</b><span>$6,700</span><em><i>No answer</i><i>Reminder ready</i></em></p></div></div>
-        </article>
-        <i class="at" id="siterevive"></i>
-        <article class="panel orange">
-          <div class="say">
-            <p class="for"><strong>SiteRevive Studio</strong><span>Local businesses</span></p>
-            <h3>Your old website, rebuilt in 48 hours.</h3>
-            <p class="what">Fast on phones, easy to call, and it looks like the business you run today.</p>
-            <p class="cost"><strong>$1,800</strong> once. Care plan is optional</p>
-            <a class="go" href="/site-revive/">Compare before and after</a>
-          </div>
-          <div class="demo" aria-hidden="true"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="view">
-  <div class="was"><b>WELCOME TO OUR WEBSITE!!!</b><span></span><span></span><span></span><u>Click here for our phone number</u><span></span><span></span></div>
-  <div class="now"><b>Leaking roof? We’ll be there today.</b><q>Call now</q><s></s><s></s><s></s></div><div class="edge"></div></div></div></div>
-        </article>
-        <i class="at" id="level4"></i>
-        <article class="panel blue">
-          <div class="say">
-            <p class="for"><strong>Level 4 Ops</strong><span>Recruiting and marketing agencies</span></p>
-            <h3>Monday’s reports are done before Monday.</h3>
-            <p class="what">Client reports, candidate intake and onboarding run on their own, so your team gets its week back.</p>
-            <p class="cost">Start with a <strong>$1,000</strong> pilot</p>
-            <a class="go" href="/level4-ops/">See what Level 4 takes over</a>
-          </div>
-          <div class="demo" aria-hidden="true"><div class="report"><div class="sheet s3"></div><div class="sheet s2"></div><div class="sheet s1"><b>Weekly client report</b><div class="bars"><i style="--h:38%;--d:0.0s"></i><i style="--h:52%;--d:0.14s"></i><i style="--h:46%;--d:0.28s"></i><i style="--h:64%;--d:0.42000000000000004s"></i><i style="--h:58%;--d:0.56s"></i><i style="--h:79%;--d:0.7000000000000001s"></i><i style="--h:92%;--d:0.8400000000000001s"></i></div><p></p><p></p><p class="k stamp" style="--d:1.8s">Ready Monday, 7 AM</p></div></div></div>
-        </article>
-        <i class="at" id="rfpforge"></i>
-        <article class="panel purple">
-          <div class="say">
-            <p class="for"><strong>RFPForge Ops</strong><span>Construction and government contractors</span></p>
-            <h3>200 pages in. One checklist out.</h3>
-            <p class="what">Finds every “must” in the RFP and shows what you meet, what’s missing and whether to bid.</p>
-            <p class="cost"><strong>$4,000</strong> once. Care plan is optional</p>
-            <a class="go" href="/rfp-forge/">See a sample checklist</a>
-          </div>
-          <div class="demo" aria-hidden="true"><div class="rfp"><div class="doc"><i></i><i class="hit"></i><i></i><i></i><i class="hit"></i><i></i><i class="hit"></i><i></i><i></i><i class="hit"></i><i></i><div class="scan"></div></div>
-  <ul><li class="k" style="--d:0.8s"><b class="ok"></b>Insurance of $2M</li><li class="k" style="--d:1.7s"><b class="ok"></b>Monthly progress report</li><li class="k" style="--d:2.6s"><b class="no"></b>Local license missing</li><li class="k" style="--d:3.4s"><b class="ok"></b>Three past projects</li></ul></div></div>
-        </article>
-        <i class="at" id="churnshield"></i>
-        <article class="panel teal">
-          <div class="say">
-            <p class="for"><strong>ChurnShield Ops</strong><span>Software companies</span></p>
-            <h3>Know who’s leaving before they leave.</h3>
-            <p class="what">Watches how customers use your product and warns you 60 to 90 days before the renewal.</p>
-            <p class="cost"><strong>$3,500</strong> once. Care plan is optional</p>
-            <a class="go" href="/churn-shield/">See the warning signs</a>
-          </div>
-          <div class="demo" aria-hidden="true"><div class="churn"><svg viewBox="0 0 420 220"><path class="grid" d="M0 40H420M0 100H420M0 160H420"/><path class="line" pathLength="1" d="M0 46C60 40 90 58 140 52S210 60 250 92s60 62 100 78 40 14 70 18"/><circle class="k ring" style="--d:1.7s" cx="252" cy="94" r="11"/></svg>
-  <p class="k alert" style="--d:1.9s"><b>Logins are down by half</b>Renews in 75 days</p><p class="k note" style="--d:2.9s">Message to the owner drafted</p></div></div>
-        </article>
-        <i class="at" id="dealdossier"></i>
-        <article class="panel yellow">
-          <div class="say">
-            <p class="for"><strong>DealDossier Ops</strong><span>Search funds, private equity and real estate</span></p>
-            <h3>Fifty deals in. The good one on top.</h3>
-            <p class="what">Checks every deal against your own rules and writes a one-page memo with the numbers.</p>
-            <p class="cost"><strong>$5,000</strong> once. Care plan is optional</p>
-            <a class="go" href="/deal-dossier/">See a sample memo</a>
-          </div>
-          <div class="demo" aria-hidden="true"><div class="deals"><div class="card c0" style="--i:0"><b>Deal 12</b><span>Price too high</span></div><div class="card c1" style="--i:1"><b>Deal 27</b><span>One big customer</span></div><div class="card c2" style="--i:2"><b>Deal 31</b><span>Falling sales</span></div><div class="card c3" style="--i:3"><b>Deal 44</b><span>Too much debt</span></div><div class="card memo"><b>Deal 48</b><p class="k" style="--d:1.9s"><i class="ok"></i>Price fits your limit</p><p class="k" style="--d:2.4s"><i class="ok"></i>Profit covers the loan</p><p class="k" style="--d:2.9s"><i class="ok"></i>No single big customer</p><q class="k" style="--d:3.6s">One-page memo ready</q></div></div></div>
-        </article>
-      </div>
+    <section id="services" class="services wrap">
+      <h2>Seven jobs I can take off your desk. <span>Each has a fixed price, and you see it before we talk.</span></h2>
+      <ul class="table"><li><a href="/ringback-ai/"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3.500h3l1.500 4-2 1.300a9 9 0 0 0 4.700 4.700l1.300-2 4 1.500v3a1 1 0 0 1-1 1A12.500 12.500 0 0 1 3 4.500a1 1 0 0 1 1-1z"/></svg><span class="who"><strong>RingBack AI</strong><small>Home services and dental</small></span><span class="job"><b>You missed the call. You didn’t lose the job.</b><small>Answers the calls you can’t take, texts the caller back within 15 seconds and puts the visit on your calendar.</small></span><span class="price"><strong>$1,500</strong><small>then $450 a month</small></span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li><li><a href="/cashpulse-ops/"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.500h10v15l-2.500-1.700L10 17.500l-2.500-1.700L5 17.500zM8 7h4M8 10.500h4"/></svg><span class="who"><strong>CashPulse Ops</strong><small>Contractors, freight brokers and agencies</small></span><span class="job"><b>Get paid without the awkward emails.</b><small>Shows who owes you and writes every follow-up. You read it, you approve it, it goes out.</small></span><span class="price"><strong>$1,500</strong><small>once</small></span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li><li><a href="/site-revive/"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.500 4.500h15v11h-15zM2.500 8h15M5 6.250h.01"/></svg><span class="who"><strong>SiteRevive Studio</strong><small>Local businesses</small></span><span class="job"><b>Your old website, rebuilt in 48 hours.</b><small>Fast on phones, easy to call, and it looks like the business you run today.</small></span><span class="price"><strong>$1,800</strong><small>once</small></span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li><li><a href="/level4-ops/"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17h14M5.500 14v-4M10 14V4M14.500 14V7.500"/></svg><span class="who"><strong>Level 4 Ops</strong><small>Recruiting and marketing agencies</small></span><span class="job"><b>Monday’s reports are done before Monday.</b><small>Client reports, candidate intake and onboarding run on their own, so your team gets its week back.</small></span><span class="price"><strong>$1,000</strong><small>for a pilot</small></span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li><li><a href="/rfp-forge/"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.500l1.500 1.500L7 4M3 13.500L4.500 15 7 12M10.500 5.500h6.500M10.500 13.500h6.500"/></svg><span class="who"><strong>RFPForge Ops</strong><small>Construction and government contractors</small></span><span class="job"><b>200 pages in. One checklist out.</b><small>Finds every “must” in the RFP and shows what you meet, what’s missing and whether to bid.</small></span><span class="price"><strong>$4,000</strong><small>once</small></span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li><li><a href="/churn-shield/"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.500 10.500h3.500l2-5.500 4 10 2-4.500h3.500"/></svg><span class="who"><strong>ChurnShield Ops</strong><small>Software companies</small></span><span class="job"><b>Know who’s leaving before they leave.</b><small>Watches how customers use your product and warns you 60 to 90 days before the renewal.</small></span><span class="price"><strong>$3,500</strong><small>once</small></span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li><li><a href="/deal-dossier/"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.500 5.500h5l1.500 2h8.500v8.500h-15z"/></svg><span class="who"><strong>DealDossier Ops</strong><small>Search funds, private equity and real estate</small></span><span class="job"><b>Fifty deals in. The good one on top.</b><small>Checks every deal against your own rules and writes a one-page memo with the numbers.</small></span><span class="price"><strong>$5,000</strong><small>once</small></span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li></ul>
     </section>
 
-    <section class="how" aria-labelledby="how">
-      <h2 id="how">How a job gets cleared</h2>
-      <ol class="steps">
-        <li class="blue"><h3>You tell me the job</h3><p>Two or three sentences by email are enough.</p></li>
-        <li class="orange"><h3>I give you one price</h3><p>It’s fixed, and there are no hourly bills.</p></li>
-        <li class="green"><h3>I build, you test</h3><p>Messages to your clients stay drafts until you approve them.</p></li>
-        <li class="purple"><h3>You own it</h3><p>It keeps working for you, even without a care plan.</p></li>
-      </ol>
+    <section class="how wrap" aria-labelledby="how">
+      <h2 id="how">From your first email to a finished system.</h2>
+      <ol><li><h3>You tell me the job</h3><p>Two or three sentences by email are enough.</p></li><li><h3>I give you one price</h3><p>It’s fixed, and there are no hourly bills.</p></li><li><h3>I build, you test</h3><p>Messages to your clients stay drafts until you approve them.</p></li><li><h3>You own it</h3><p>It keeps working for you, even without a care plan.</p></li></ol>
     </section>
 
-    <section id="games" class="games">
-      <div class="open"><h2>After work, play</h2><p>I design, build and publish these games myself.</p></div>
-      <div class="shelf">
-          <article class="game mergejar">
-            <a class="screen" href="/mergejar/" aria-label="Merge Jar: more about the game"><video poster="/assets/play/mergejar.webp" src="/assets/play/mergejar.mp4" muted loop playsinline preload="none" tabindex="-1"></video></a>
-            <div class="info"><h3><img src="/assets/icon-mergejar.webp" alt="" width="256" height="256"><a href="/mergejar/">Merge Jar</a></h3><p>Two cozy games in one. Bring Gran’s village back to life, or just drop cakes in a jar.</p><p class="modes">Village story, Classic, Adventure, Order Rush</p><p class="stores"><a class="store" href="https://apps.apple.com/app/id6839603853">App Store</a></p></div>
-          </article>
-          <article class="game blockcrush">
-            <a class="screen" href="/blockcrush/" aria-label="Block Crush: more about the game"><video poster="/assets/play/blockcrush.webp" src="/assets/play/blockcrush.mp4" muted loop playsinline preload="none" tabindex="-1"></video></a>
-            <div class="info"><h3><img src="/assets/icon-blockcrush.webp" alt="" width="256" height="256"><a href="/blockcrush/">Block Crush</a></h3><p>Fit the blocks, clear the lines, chain the combos. Works offline.</p><p class="modes">Classic, Mosaic Quest, Adventure and 11 more puzzles</p><p class="stores"><a class="store" href="https://apps.apple.com/app/id6755646573">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=com.blockcrush.flutter">Google Play</a></p></div>
-          </article>
-          <article class="game cakecut">
-            <a class="screen" href="/fairslice/" aria-label="Cake Cut: more about the game"><video poster="/assets/play/cakecut.webp" src="/assets/play/cakecut.mp4" muted loop playsinline preload="none" tabindex="-1"></video></a>
-            <div class="info"><h3><img src="/assets/icon-cakecut.webp" alt="" width="256" height="256"><a href="/fairslice/">Cake Cut</a></h3><p>Cut cakes, pizzas and fruit into exact shares. How close can you get?</p><p class="modes">New version on its way. In the store as Fair Slice</p><p class="stores"><a class="store" href="https://apps.apple.com/app/id6824897584">App Store</a></p></div>
-          </article>
-      </div>
-      <p class="more">Also from me: <a href="/furrfind/">FurrFind</a>, a dog and cat breed finder, <a href="/matchtales/">Match Tales</a> and <a href="/returns-dept/">Returns Dept.</a></p>
+    <section id="games" class="games wrap">
+      <h2>After work, play. <span>I design, build and publish these games myself.</span></h2>
+      <div class="shelf"><article class="game blockcrush"><div class="info"><img src="/assets/icon-blockcrush.webp" alt="" width="256" height="256"><h3><a href="/blockcrush/">Block Crush</a></h3><p>Fit the blocks, clear the lines, chain the combos. Works offline.</p><p class="modes">Classic, Mosaic Quest, Adventure and 11 more puzzles</p><p class="stores"><a class="store" href="https://apps.apple.com/app/id6755646573">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=com.blockcrush.flutter">Google Play</a></p></div><a class="phone" href="/blockcrush/" aria-label="Block Crush: more about the game"><video poster="/assets/play/blockcrush.webp" src="/assets/play/blockcrush.mp4" muted loop playsinline preload="none" tabindex="-1"></video></a></article><article class="game mergejar"><div class="info"><img src="/assets/icon-mergejar.webp" alt="" width="256" height="256"><h3><a href="/mergejar/">Merge Jar</a></h3><p>Two cozy games in one. Bring Gran’s village back to life, or just drop cakes in a jar.</p><p class="modes">Village story, Classic, Adventure and Order Rush</p><p class="stores"><a class="store" href="https://apps.apple.com/app/id6839603853">App Store</a></p></div><a class="phone" href="/mergejar/" aria-label="Merge Jar: more about the game"><video poster="/assets/play/mergejar.webp" src="/assets/play/mergejar.mp4" muted loop playsinline preload="none" tabindex="-1"></video></a></article></div>
+      <ul class="others"><li><img src="/assets/icon-cakecut.webp" alt="" width="256" height="256"><p><a href="/fairslice/">Cake Cut</a> Cut cakes, pizzas and fruit into exact shares. A new version is on its way, and it’s in the store as <a href="https://apps.apple.com/app/id6824897584">Fair Slice</a>.</p></li><li><p>Also from me: <a href="/furrfind/">FurrFind</a>, a dog and cat breed finder, <a href="/matchtales/">Match Tales</a> and <a href="/returns-dept/">Returns Dept.</a></p></li></ul>
     </section>
 
-    <section id="contact" class="contact">
+    <section id="about" class="about wrap">
+      <h2>One person, start to finish.</h2>
+      <p>You talk to the person who builds your system. I plan it, build it, test it and show your team how to use it. I work remotely, and most updates come in writing, so you don’t lose your day to meetings.</p>
+    </section>
+
+    <section id="contact" class="wrap"><div class="contact">
       <h2>What’s piling up on your desk?</h2>
-      <div class="talk"><p>Write two or three sentences about it. I’ll tell you if I can help and what it would cost.</p>
-      <a class="address" href="mailto:athar@atharbuilds.com?subject=Project%20enquiry">athar@atharbuilds.com</a><button type="button" id="copy" hidden>Copy address</button></div>
-      <div id="about" class="about"><p><strong>One person, start to finish.</strong> You talk to the person who builds your system. I plan it, build it, test it and show your team how to use it. I work remotely, and most updates come in writing, so you don’t lose your day to meetings.</p></div>
-    </section>
+      <p>Write two or three sentences about it. I’ll tell you if I can help and what it would cost.</p>
+      <p class="cta"><a class="btn light" href="mailto:athar@atharbuilds.com?subject=Project%20enquiry">athar@atharbuilds.com</a><button type="button" class="btn ghost" id="copy" hidden>Copy address</button></p>
+    </div></section>
   </main>
-  <footer><p><a class="name" href="/"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="currentColor"><path d="M23 7h11.500L18.200 57H3.500z"/><path d="M41 7H29.500l16.300 50H60.500z"/></g><path class="drop" d="M27.600 34h8.800l3.700 11H23.900z"/></svg>Athar Builds</a><span>© 2026 Mian Muhammad Athar</span></p>
-    <nav aria-label="Block Crush legal pages"><span>Block Crush:</span><a href="/privacy-policy.html">Privacy</a><a href="/terms-of-use.html">Terms</a><a href="/data-deletion.html">Data deletion</a><a href="/support.html">Support</a></nav>
+  <footer class="wrap"><div><a class="name" href="/"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="currentColor"><path d="M23 7h11.500L18.200 57H3.500z"/><path d="M41 7H29.500l16.300 50H60.500z"/></g><path fill="#ffc52e" d="M27.600 34h8.800l3.700 11H23.900z"/></svg>Athar Builds</a><p>© 2026 Mian Muhammad Athar</p></div>
+    <nav aria-label="All services"><b>Services</b><a href="/ringback-ai/">RingBack AI</a><a href="/cashpulse-ops/">CashPulse Ops</a><a href="/site-revive/">SiteRevive Studio</a><a href="/level4-ops/">Level 4 Ops</a><a href="/rfp-forge/">RFPForge Ops</a><a href="/churn-shield/">ChurnShield Ops</a><a href="/deal-dossier/">DealDossier Ops</a></nav>
+    <nav aria-label="Games"><b>Games</b><a href="/blockcrush/">Block Crush</a><a href="/mergejar/">Merge Jar</a><a href="/fairslice/">Cake Cut</a><a href="/furrfind/">FurrFind</a><a href="/matchtales/">Match Tales</a><a href="/returns-dept/">Returns Dept.</a></nav>
+    <nav aria-label="Block Crush legal pages"><b>Block Crush</b><a href="/privacy-policy.html">Privacy</a><a href="/terms-of-use.html">Terms</a><a href="/data-deletion.html">Data deletion</a><a href="/support.html">Support</a></nav>
   </footer>
 </body>
 </html>
