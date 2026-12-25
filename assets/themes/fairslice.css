@@ -1,0 +1,13 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=dark]{--cream-bg:#191307;--cream-fg:#fff6e5;--cream-bd:#3b3427;--cream-sh:#3b3427;--berry-bg:#c4245a;--berry-fg:#ff8ea5;--berry-bd:#c4245a;--berry-sh:#c4245a;--ink-bg:#43201f;--ink-fg:#f7c8c5;--ink-bd:#795b59;--ink-sh:#43201f;--soft-bg:#75504a;--soft-fg:#deb3ab;--soft-bd:#795b56;--soft-sh:#75504a;--blue-bg:#2546b8;--blue-fg:#a5c0ff;--blue-bd:#2546b8;--blue-sh:#2546b8;--line-bg:#35250c;--line-fg:#f0d9b8;--line-bd:#41331d;--line-sh:#3e3324}
+:root[data-theme=dark] body{background:var(--cream-bg);color:var(--ink-fg)}
+:root[data-theme=dark] .awning{background:repeating-linear-gradient(90deg,var(--berry-bg) 0 44px,#1f1717 44px 88px);border-bottom:4px solid #ffc83d}
+:root[data-theme=dark] h1{color:var(--berry-fg)}
+:root[data-theme=dark] h1 span{color:var(--ink-fg)}
+:root[data-theme=dark] .soft{color:var(--soft-fg)}
+:root[data-theme=dark] .btn{background:#17823b;color:#fff;text-decoration:none;box-shadow:0 4px 0 #0e5b28}
+:root[data-theme=dark] .btn:focus-visible,:root[data-theme=dark] a:focus-visible,:root[data-theme=dark] summary:focus-visible{outline:3px solid var(--blue-bd)}
+:root[data-theme=dark] .band{border-top:2px solid var(--line-bd)}
+:root[data-theme=dark] details{border-bottom:2px solid var(--line-bd)}
+:root[data-theme=dark] footer{color:var(--soft-fg)}
+:root[data-theme=dark] a{color:var(--blue-fg)}

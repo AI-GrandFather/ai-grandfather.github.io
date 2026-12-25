@@ -1,0 +1,34 @@
+{
+  "home": [
+    ":root[data-theme=dark] .btn.ghost,:root[data-theme=dark] .btn.ghost:hover{color:#fff}",
+    ":root[data-theme=dark] .btn.ghost{background:none}",
+    ":root[data-theme=dark] .btn.ghost:hover{background:#262a36}"
+  ],
+  "rfp-forge": [
+    ":root[data-theme=dark] td[style*=\"#475569\"],:root[data-theme=dark] td[style*=\"rgb(100, 116, 139)\"]{color:#a9b4c4!important}"
+  ],
+  "ringback-ai": [
+    ":root[data-theme=dark] .scenario-btn{background:var(--navy-900-bg);color:#cbd5e1}"
+  ],
+  "mergejar": [
+    ":root[data-theme=dark] .brand{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:#fff3e4}",
+    ":root[data-theme=dark] .brand img{width:39px;height:46px;object-fit:cover;object-position:left}",
+    ":root[data-theme=dark] .brand::after{content:\"Merge Jar\";content:\"Merge Jar\" / \"\";font:700 1.55rem/1 Fredoka,system-ui,sans-serif;letter-spacing:-.02em}"
+  ],
+  "mergejar-data-deletion": [
+    ":root[data-theme=dark] .brand{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:#fff3e4}",
+    ":root[data-theme=dark] .brand img{width:39px;height:46px;object-fit:cover;object-position:left}",
+    ":root[data-theme=dark] .brand::after{content:\"Merge Jar\";content:\"Merge Jar\" / \"\";font:700 1.55rem/1 Fredoka,system-ui,sans-serif;letter-spacing:-.02em}"
+  ],
+  "crown-ecommerce": [
+    ":root[data-theme=dark] body{background:linear-gradient(135deg,#171b33 0%,#241a38 60%,#2b1c36 100%)}",
+    ":root[data-theme=dark] .header{background:linear-gradient(135deg,#3a4a9c 0%,#543679 100%)}"
+  ],
+  "deal-dossier": [
+    ":root[data-theme] .btn-gold,:root[data-theme] .btn-primary{background:#c8a96a;color:#0b0d10}",
+    ":root[data-theme] .btn-gold:hover,:root[data-theme] .btn-primary:hover{background:#d8be86;color:#0b0d10}"
+  ],
+  "level4-ops": [
+    ":root[data-theme=dark] .btn-primary,:root[data-theme=dark] .price-badge{color:#0b1220}"
+  ]
+}

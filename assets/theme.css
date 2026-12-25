@@ -1,0 +1,9 @@
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.theme-switch{all:unset;box-sizing:border-box;position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:60;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;cursor:pointer;background:#fff;color:#14161f;box-shadow:0 0 0 1px #14161f24,0 6px 20px #14161f33}
+.theme-switch svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.800;stroke-linecap:round;stroke-linejoin:round}
+.theme-switch:hover{background:#eef0f6}.theme-switch:focus-visible{outline:3px solid #2454ff;outline-offset:3px}
+.theme-switch .sun{display:none}
+:root[data-theme=dark] .theme-switch{background:#272b38;color:#f4f5f9;box-shadow:0 0 0 1px #ffffff2b,0 6px 20px #0008}
+:root[data-theme=dark] .theme-switch:hover{background:#353a4a}:root[data-theme=dark] .theme-switch:focus-visible{outline-color:#8fa8ff}
+:root[data-theme=dark] .theme-switch .sun{display:block}:root[data-theme=dark] .theme-switch .moon{display:none}
+@media print{.theme-switch{display:none}}

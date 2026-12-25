@@ -1,0 +1,19 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=dark]{--ink-bg:#40152f;--ink-fg:#fec4e2;--ink-bd:#755a68;--ink-sh:#40152f;--muted-bg:#69505b;--muted-fg:#d3b6c3;--muted-bd:#745b66;--muted-sh:#69505b;--paper-bg:#17120a;--paper-fg:#fff7eb;--paper-bd:#3b342b;--paper-sh:#3b342b;--cream-bg:#1e171b;--cream-fg:#fffdf7;--cream-bd:#373531;--cream-sh:#373531;--line-bg:#432c22;--line-fg:#e8cabd;--line-bd:#462f25;--line-sh:#433129;--berry-bg:#5f1940;--berry-fg:#ffb6d7;--berry-bd:#765a66;--berry-sh:#5f1940;--orange-bg:#ffbd62;--orange-fg:#ffbd62;--orange-bd:#ffbd62;--orange-sh:#3f3324}
+:root[data-theme=dark] body{background:var(--paper-bg);color:var(--ink-fg)}
+:root[data-theme=dark] a{color:inherit}
+:root[data-theme=dark] a:focus-visible,:root[data-theme=dark] button:focus-visible,:root[data-theme=dark] textarea:focus-visible,:root[data-theme=dark] select:focus-visible{outline:3px solid #a94563}
+:root[data-theme=dark] .hero{background:#401128;color:var(--paper)}
+:root[data-theme=dark] .hero p{color:#ffd8c2}
+:root[data-theme=dark] .hero-art{box-shadow:0 17px 42px #22051966}
+:root[data-theme=dark] .button,:root[data-theme=dark] button{border:0;background:var(--orange-bg);color:#431b2d}
+:root[data-theme=dark] .button{text-decoration:none}
+:root[data-theme=dark] .listing,:root[data-theme=dark] .article{background:var(--cream-bg);border:1px solid var(--line-bd)}
+:root[data-theme=dark] select{background:#1e171b;color:var(--ink-fg);border:1px solid var(--line-bd)}
+:root[data-theme=dark] .field{border:1px solid var(--line-bd);background:var(--paper-bg)}
+:root[data-theme=dark] .field textarea{color:var(--ink-fg);border:1px solid var(--line-bd);background:#1e171b}
+:root[data-theme=dark] .count,:root[data-theme=dark] .status,:root[data-theme=dark] .article .muted{color:var(--muted-fg)}
+:root[data-theme=dark] footer{border-top:1px solid var(--line-bd)}
+:root[data-theme=dark] .brand{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:#fff3e4}
+:root[data-theme=dark] .brand img{width:39px;height:46px;object-fit:cover;object-position:left}
+:root[data-theme=dark] .brand::after{content:"Merge Jar";content:"Merge Jar" / "";font:700 1.55rem/1 Fredoka,system-ui,sans-serif;letter-spacing:-.02em}

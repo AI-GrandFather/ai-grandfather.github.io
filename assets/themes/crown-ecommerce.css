@@ -1,0 +1,24 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=dark] body{background:linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);color:#333}
+:root[data-theme=dark] .container{background:#17191f;box-shadow:0 20px 60px rgba(0, 0, 0, 0.3)}
+:root[data-theme=dark] .header{background:linear-gradient(135deg, #667eea 0%, #764ba2 100%);color:white}
+:root[data-theme=dark] .nav a{color:white;text-decoration:none;background:#17191f24;border:1px solid #35353533}
+:root[data-theme=dark] .nav a:hover{background:#17191f40}
+:root[data-theme=dark] .badge-bar{background:linear-gradient(135deg, #241703 0%, #4d3127 100%);color:#ff8b81}
+:root[data-theme=dark] .section{background:linear-gradient(135deg, #121419 0%, #2c3544 100%);border-left:5px solid #667eea}
+:root[data-theme=dark] .section:hover{box-shadow:0 5px 15px rgba(102, 126, 234, 0.3)}
+:root[data-theme=dark] .section h2{color:#95acff}
+:root[data-theme=dark] .section p,:root[data-theme=dark] .section li{color:#c1c1c1}
+:root[data-theme=dark] .highlight-box{background:#17191f;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+:root[data-theme=dark] .highlight-box strong{color:#cda4fe}
+:root[data-theme=dark] ul li{background:#17191f;border-left:4px solid #f093fb;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
+:root[data-theme=dark] ul li:before{color:#95acff}
+:root[data-theme=dark] .app-card{background:#17191f;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+:root[data-theme=dark] .app-info h3{color:#95acff}
+:root[data-theme=dark] .app-info p{color:#b2b2b2}
+:root[data-theme=dark] .app-badge{background:linear-gradient(135deg, #667eea, #764ba2);color:white}
+:root[data-theme=dark] .contact-link{color:#95acff;text-decoration:none}
+:root[data-theme=dark] .contact-link:hover{color:#cda4fe;text-decoration:underline}
+:root[data-theme=dark] .footer{background:linear-gradient(135deg, #667eea 0%, #764ba2 100%);color:white}
+:root[data-theme=dark] body{background:linear-gradient(135deg,#171b33 0%,#241a38 60%,#2b1c36 100%)}
+:root[data-theme=dark] .header{background:linear-gradient(135deg,#3a4a9c 0%,#543679 100%)}

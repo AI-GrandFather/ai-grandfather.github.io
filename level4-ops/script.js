@@ -1,4 +1,4 @@
-// Level 4 Ops — Interactive Savings Calculator, Health Check & Theme Toggle
+// Level 4 Ops — Interactive Savings Calculator, Health Check
 (function () {
   "use strict";
 
@@ -72,40 +72,6 @@
     hoursInput.addEventListener("input", updateCalculator);
     rateInput.addEventListener("input", updateCalculator);
     updateCalculator();
-  }
-
-  // Theme toggle (light default, persists in localStorage)
-  const themeBtn = document.getElementById("theme-toggle");
-  const root = document.documentElement;
-
-  function applyTheme(theme) {
-    if (theme === "dark") {
-      root.setAttribute("data-theme", "dark");
-      if (themeBtn) themeBtn.querySelector(".theme-label").textContent = "Light";
-    } else {
-      root.removeAttribute("data-theme");
-      if (themeBtn) themeBtn.querySelector(".theme-label").textContent = "Dark";
-    }
-  }
-
-  let savedTheme = "light";
-  try {
-    savedTheme = window.localStorage.getItem("l4ops-theme") || "light";
-  } catch (_) {
-    savedTheme = "light";
-  }
-  applyTheme(savedTheme);
-
-  if (themeBtn) {
-    themeBtn.addEventListener("click", function () {
-      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      applyTheme(next);
-      try {
-        window.localStorage.setItem("l4ops-theme", next);
-      } catch (_) {
-        // ignore storage restrictions
-      }
-    });
   }
 
   // Workflow Health Check + Client-Side 1-Page Summary (.md) Download

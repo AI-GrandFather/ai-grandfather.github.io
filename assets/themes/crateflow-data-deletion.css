@@ -1,0 +1,19 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=light] body{background:#fbf2e9;color:#241d00}
+:root[data-theme=light] .container{background:#fdf5ef;border:1px solid #321c0044;box-shadow:0 20px 50px #0000002d}
+:root[data-theme=light] h1{background:linear-gradient(90deg,#483400,#643d00);color:transparent;-webkit-background-clip:text;background-clip:text}
+:root[data-theme=light] h2{color:#483400}
+:root[data-theme=light] h3{color:#1f1911}
+:root[data-theme=light] a{color:#3a2d01;text-decoration:underline}
+:root[data-theme=light] a:hover{color:#262100}
+:root[data-theme=light] a:focus-visible{outline:3px solid #fbbf24}
+:root[data-theme=light] .muted{color:#553a13}
+:root[data-theme=light] .summary,:root[data-theme=light] .toc,:root[data-theme=light] .callout{background:#fef8f4;border:1px solid #321c0044}
+:root[data-theme=light] footer{border-top:1px solid #22222221}
+:root[data-theme=light] header{border-bottom:1px solid #22222221}
+:root[data-theme=light] .brand{color:#1f1911;text-decoration:none}
+:root[data-theme=light] nav a{text-decoration:none;color:#2d2400}
+:root[data-theme=light] nav a[aria-current="page"],:root[data-theme=light] nav a:hover{color:#483400;text-decoration:underline}
+:root[data-theme=light] .skip{background:#fdf5ef}
+:root[data-theme=light] .app-icon{border:3px solid #321c0066;box-shadow:0 16px 38px #0000002d}
+:root[data-theme=light] .badges span{background:#fef8f4;border:1px solid #321c0055;color:#2d2400}

@@ -1,0 +1,12 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=dark] body{background:#140e04;color:#f7c8c5}
+:root[data-theme=dark] body::before{background:repeating-linear-gradient(90deg,#c4245a 0 36px,#1f1717 36px 72px);border-bottom:4px solid #ffc83d}
+:root[data-theme=dark] .skip:focus{background:#1f1717}
+:root[data-theme=dark] .brand{text-decoration:none}
+:root[data-theme=dark] h1{color:#ff8ea5}
+:root[data-theme=dark] a{color:#a5c0ff}
+:root[data-theme=dark] a:focus-visible{outline:3px solid #2546b8}
+:root[data-theme=dark] .box,:root[data-theme=dark] .card,:root[data-theme=dark] .notice,:root[data-theme=dark] .toc{background:#1f1717;border:2px solid #41331d}
+:root[data-theme=dark] .muted{color:#deb3ab}
+:root[data-theme=dark] td,:root[data-theme=dark] th{border:1px solid #41331d}
+:root[data-theme=dark] footer{border-top:2px solid #41331d}

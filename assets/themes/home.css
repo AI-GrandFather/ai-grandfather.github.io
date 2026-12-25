@@ -1,0 +1,131 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=dark]{--ink-bg:#11131a;--ink-fg:#dfe2ed;--ink-bd:#60636c;--ink-sh:#11131a;--mute-bg:#373d4b;--mute-fg:#b3b9cb;--mute-bd:#303543;--mute-sh:#5f6575;--line-bg:#1e2026;--line-fg:#e5e7ee;--line-bd:#34353a;--line-sh:#34353a;--tint-bg:#13141a;--tint-fg:#f5f6f9;--tint-bd:#343538;--tint-sh:#343538;--blue-bg:#2454ff;--blue-fg:#94b4fd;--blue-bd:#2454ff;--blue-sh:#2454ff;--ok-bg:#0b7a4a;--ok-fg:#73d09b;--ok-bd:#0b7a4a;--ok-sh:#0b7a4a;--bad-bg:#c4202f;--bad-fg:#ff948f;--bad-bd:#c4202f;--bad-sh:#c4202f;--warn-bg:#8f5a00;--warn-fg:#e6ac66;--warn-bd:#8f5a00;--warn-sh:#8f5a00}
+:root[data-theme=dark] body{background:#0e0f15;color:var(--ink-fg)}
+:root[data-theme=dark] h1 span,:root[data-theme=dark] h2 span{color:var(--mute-fg)}
+:root[data-theme=dark] a{color:inherit}
+:root[data-theme=dark] small{color:var(--mute-fg)}
+:root[data-theme=dark] :focus-visible{outline:2px solid var(--blue-bd)}
+:root[data-theme=dark] .skip{background:var(--ink-bg);color:#fff}
+:root[data-theme=dark] .ic,:root[data-theme=dark] .arrow{fill:none;stroke:currentColor}
+:root[data-theme=dark] .top{background:#17191fe6;border-bottom:1px solid transparent}
+:root[data-theme=dark] .top.moved{border-color:var(--line-bd)}
+:root[data-theme=dark] .name{text-decoration:none}
+:root[data-theme=dark] .top nav a:not(.btn){text-decoration:none;color:var(--mute-fg)}
+:root[data-theme=dark] .top nav a:not(.btn):hover{color:var(--ink-fg)}
+:root[data-theme=dark] .btn{background:#eceef5;color:#14161f}
+:root[data-theme=dark] .btn:hover{background:#ced1d8;color:#14161f}
+:root[data-theme=dark] .btn.quiet{background:#17191f;color:var(--ink-fg);box-shadow:inset 0 0 0 1px #32353d}
+:root[data-theme=dark] .btn.quiet:hover{background:var(--tint-bg)}
+:root[data-theme=dark] .intro>p:first-child{color:var(--mute-fg)}
+:root[data-theme=dark] .stage{background:#181d2b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='360'%3E%3Cg fill='%231d233a'%3E%3Crect x='2' y='2' width='116' height='116' rx='16'/%3E%3Crect x='122' y='2' width='116' height='116' rx='16'/%3E%3Crect x='122' y='122' width='116' height='116' rx='16'/%3E%3Crect x='362' y='242' width='116' height='116' rx='16'/%3E%3C/g%3E%3Cg fill='%23141720'%3E%3Crect x='362' y='2' width='116' height='116' rx='16'/%3E%3Crect x='362' y='122' width='116' height='116' rx='16'/%3E%3Crect x='2' y='242' width='116' height='116' rx='16'/%3E%3C/g%3E%3C/svg%3E") 50% 0/480px 360px}
+:root[data-theme=dark] .app{background:#17191f;box-shadow:0 0 0 1px #1f3a9a1a,0 30px 70px -24px #1f3a9a52}
+:root[data-theme=dark] .tabs{background:#17191f;border-right:1px solid var(--line-bd)}
+:root[data-theme=dark] .list button{color:var(--mute-fg);background:none;border:0}
+@media (hover:hover){:root[data-theme=dark] .list button:hover{color:var(--ink-fg)}}
+@media (hover:hover){:root[data-theme=dark] .list button:not([aria-selected=true]):hover{background:#16181e}}
+:root[data-theme=dark] .list [aria-selected=true]{color:var(--ink-fg);background:#17191f;box-shadow:0 0 0 1px var(--line-sh),0 2px 5px #11131a0d}
+:root[data-theme=dark] .list [aria-selected=true] .ic{color:var(--blue-fg)}
+:root[data-theme=dark] .note{color:var(--mute-fg)}
+:root[data-theme=dark] .note button{color:var(--ink-fg);background:none;border:0;text-decoration:underline}
+:root[data-theme=dark] .side{border-left:1px solid var(--line-bd)}
+:root[data-theme=dark] .rows .sel{background:var(--tint-bg)}
+:root[data-theme=dark] .rows em{color:var(--mute-fg)}
+:root[data-theme=dark] .rows em::before{background:#383d49}
+:root[data-theme=dark] .rows .ok{color:var(--ok-fg)}
+:root[data-theme=dark] .rows .ok::before{background:#17a267}
+:root[data-theme=dark] .rows .bad{color:var(--bad-fg)}
+:root[data-theme=dark] .rows .bad::before{background:#e03a48}
+:root[data-theme=dark] .rows .warn{color:var(--warn-fg)}
+:root[data-theme=dark] .rows .warn::before{background:#eba21a}
+:root[data-theme=dark] .chat p{background:#17191f}
+:root[data-theme=dark] .chat .out{background:var(--blue-bg);color:#fff}
+:root[data-theme=dark] .card{border:1px solid var(--line-bd);color:var(--mute-fg)}
+:root[data-theme=dark] .card b{color:var(--ink-fg)}
+:root[data-theme=dark] .done{border-color:#213c30;background:#0e1512}
+:root[data-theme=dark] .letter{border:1px solid var(--line-bd)}
+:root[data-theme=dark] .fake{box-shadow:inset 0 0 0 1px #32353d}
+:root[data-theme=dark] .fake.main{background:var(--blue-bg);color:#fff;box-shadow:none}
+:root[data-theme=dark] .bars i{background:#222840}
+:root[data-theme=dark] .bars i:last-child{background:var(--blue-bg)}
+:root[data-theme=dark] dl>div{border-top:1px solid var(--line-bd)}
+:root[data-theme=dark] dt{color:var(--mute-fg)}
+:root[data-theme=dark] .page{border:1px solid var(--line-bd)}
+:root[data-theme=dark] .page i{background:#1b1c23}
+:root[data-theme=dark] .page .hit{background:#2f364f}
+:root[data-theme=dark] .spark{fill:none}
+:root[data-theme=dark] .spark.ok{stroke:#52cc8e}
+:root[data-theme=dark] .spark.bad{stroke:#fe8a89}
+:root[data-theme=dark] .spark.warn{stroke:#eba21a}
+:root[data-theme=dark] .line .g{stroke:var(--line-fg);fill:none}
+:root[data-theme=dark] .line .l{fill:none;stroke:var(--ink-fg)}
+:root[data-theme=dark] .line circle{fill:#fe8a89;stroke:#fff}
+:root[data-theme=dark] .explore{border-top:1px solid var(--line-bd)}
+:root[data-theme=dark] .explore a{color:var(--blue-fg);text-decoration:none}
+:root[data-theme=dark] .explore a:hover{text-decoration:underline}
+:root[data-theme=dark] .explore .arrow{color:inherit}
+:root[data-theme=dark] .trust{border-bottom:1px solid var(--line-bd)}
+:root[data-theme=dark] .trust li::before{background:#ffc52e}
+:root[data-theme=dark] .new{background:#17191f}
+:root[data-theme=dark] .nb .main{background:#d9560b}
+:root[data-theme=dark] .new .sub{color:var(--mute-fg)}
+:root[data-theme=dark] .tiles i{background:#2a180b}
+:root[data-theme=dark] .tiles i:nth-child(2){background:#392211}
+:root[data-theme=dark] .tiles i:nth-child(3){background:#49311f}
+:root[data-theme=dark] .old{background:#33301f}
+:root[data-theme=dark] .old b{background:#2b270a;color:#ffb5ac}
+:root[data-theme=dark] .old u{color:#b9cbfe}
+:root[data-theme=dark] .old span{background:#423d29;border:2px ridge #383627}
+:root[data-theme=dark] .bar{background:var(--ink-bg)}
+:root[data-theme=dark] .bar::after{background:#17191f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2311131a' stroke-width='1.600' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 6l-4 4 4 4M13 6l4 4-4 4'/%3E%3C/svg%3E") 50%/22px no-repeat;box-shadow:0 0 0 1px var(--line-sh),0 6px 16px #11131a33}
+:root[data-theme=dark] .compare:has(input:focus-visible) .bar::after{outline:2px solid var(--blue-bd)}
+:root[data-theme=dark] .how{background:var(--tint-bg)}
+:root[data-theme=dark] .table{border-bottom:1px solid var(--line-bd)}
+:root[data-theme=dark] .table a{border-top:1px solid var(--line-bd);text-decoration:none}
+:root[data-theme=dark] .table a::before{background:var(--tint-bg)}
+:root[data-theme=dark] .table .ic{color:var(--mute-fg)}
+:root[data-theme=dark] .table a:hover .ic{color:var(--blue-fg)}
+:root[data-theme=dark] .arrow{color:#a4aab8}
+:root[data-theme=dark] .table a:hover .arrow{color:var(--ink-fg)}
+:root[data-theme=dark] .how li{border-top:1px solid #31353e}
+:root[data-theme=dark] .how li::before{background:var(--ink-bg);box-shadow:0 0 0 6px var(--tint-sh)}
+:root[data-theme=dark] .how li:last-child::before{background:var(--blue-bg)}
+:root[data-theme=dark] .how p{color:var(--mute-fg)}
+:root[data-theme=dark] .blockcrush{background:#191e2f}
+:root[data-theme=dark] .mergejar{background:#251807}
+:root[data-theme=dark] .info h3 a{text-decoration:none}
+:root[data-theme=dark] .info h3 a:hover{text-decoration:underline}
+:root[data-theme=dark] .info .modes{color:#bbc2d6}
+:root[data-theme=dark] .store{background:var(--ink-bg);color:#fff;text-decoration:none}
+:root[data-theme=dark] .store:hover{background:#2c303d}
+:root[data-theme=dark] .phone{border:6px solid var(--ink-bd);background:var(--ink-bg)}
+:root[data-theme=dark] .cakecut{background:#28171e}
+:root[data-theme=dark] .returns{background:#171f17}
+:root[data-theme=dark] .about p{color:var(--mute-fg)}
+:root[data-theme=dark] .open p{color:var(--mute-fg)}
+:root[data-theme=dark] .open li a{border-top:1px solid var(--line-bd);text-decoration:none}
+:root[data-theme=dark] .open li a:hover b{color:var(--blue-fg);text-decoration:underline}
+:root[data-theme=dark] .btn.ghost{background:none;box-shadow:inset 0 0 0 1px #4a5061}
+:root[data-theme=dark] .btn.ghost:hover{background:#262a36}
+:root[data-theme=dark] .btn.sun{background:#ffc52e;color:var(--ink)}
+:root[data-theme=dark] .btn.sun:hover{background:#ffd669}
+:root[data-theme=dark] .contact{background:var(--ink-bg);color:#fff}
+:root[data-theme=dark] .contact h2 span{color:#ffc52e}
+:root[data-theme=dark] .contact h2+p{color:#b6bccb}
+:root[data-theme=dark] input,:root[data-theme=dark] textarea{color:#fff;background:#1b1e29;border:1px solid #2f3546}
+:root[data-theme=dark] textarea::placeholder{color:#9aa1b3}
+:root[data-theme=dark] form input:focus,:root[data-theme=dark] textarea:focus{outline:2px solid #ffc52e}
+:root[data-theme=dark] form small{color:#b6bccb}
+:root[data-theme=dark] .contact :focus-visible{outline-color:#ffc52e}
+:root[data-theme=dark] footer{background:var(--ink-bg);color:#a9b0c0}
+:root[data-theme=dark] footer .wrap{border-top:1px solid #5e6371}
+:root[data-theme=dark] footer .name,:root[data-theme=dark] footer b{color:#fff}
+:root[data-theme=dark] footer nav a{text-decoration:none}
+:root[data-theme=dark] footer a:hover{color:#fff;text-decoration:underline}
+:root[data-theme=dark] footer :focus-visible{outline-color:#ffc52e}
+@media (max-width:900px){:root[data-theme=dark] .tabs{border-right:0;border-bottom:1px solid var(--line-bd)}}
+@media (max-width:640px){:root[data-theme=dark] .side{border-left:0;border-top:1px solid var(--line-bd)}}
+@media (max-width:480px){:root[data-theme=dark] .how li{border-top:0;border-left:1px solid #31353e}}
+@media (max-width:480px){:root[data-theme=dark] .how li:last-child{border-color:transparent}}
+:root[data-theme=dark] .btn.ghost,:root[data-theme=dark] .btn.ghost:hover{color:#fff}
+:root[data-theme=dark] .btn.ghost{background:none}
+:root[data-theme=dark] .btn.ghost:hover{background:#262a36}

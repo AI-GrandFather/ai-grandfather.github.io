@@ -1,0 +1,7 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=light] body{background:#e9f7f1;color:#292929}
+:root[data-theme=light] .support-container{background:#ffffffa6;border:1px solid #22222221}
+:root[data-theme=light] h1,:root[data-theme=light] h2{color:#02431d}
+:root[data-theme=light] a{color:#02431d;text-decoration:none}
+:root[data-theme=light] .contact-box{background:#ffffffa6;border:1px solid #002a0f2e}
+:root[data-theme=light] footer{border-top:1px solid #22222221}

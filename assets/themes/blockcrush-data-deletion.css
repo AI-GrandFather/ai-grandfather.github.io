@@ -1,0 +1,28 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=dark]{--ink-bg:#141d45;--ink-fg:#cedafe;--ink-bd:#5a627b;--ink-sh:#141d45;--muted-bg:#535b7c;--muted-fg:#b2bce1;--muted-bd:#5c627b;--muted-sh:#535b7c;--paper-bg:#13151d;--paper-fg:#f1f4ff;--paper-bd:#33353d;--paper-sh:#33353d;--card-bg:#17191f;--card-fg:#ffffff;--card-bd:#353535;--card-sh:#353535;--line-bg:#232738;--line-fg:#d5dcf3;--line-bd:#2f3446;--line-sh:#303545;--navy-bg:#121b4f;--navy-fg:#cddafe;--navy-bd:#5a627b;--navy-sh:#121b4f;--sky-bg:#222840;--sky-fg:#cfdaff;--sky-bd:#2e344a;--sky-sh:#303545;--gold-bg:#ffc52e;--gold-fg:#ffc52e;--gold-bd:#ffc52e;--gold-sh:#3c3423;--blue-bg:#2447d8;--blue-fg:#a0bcfd;--blue-bd:#2447d8;--blue-sh:#2447d8}
+:root[data-theme=dark] body{background:var(--paper-bg);color:var(--ink-fg)}
+:root[data-theme=dark] a{color:inherit}
+:root[data-theme=dark] a:focus-visible,:root[data-theme=dark] summary:focus-visible,:root[data-theme=dark] button:focus-visible{outline:3px solid var(--blue-bd)}
+:root[data-theme=dark] .skip{background:var(--card-bg)}
+:root[data-theme=dark] .brand{text-decoration:none}
+:root[data-theme=dark] .hero{background:var(--navy-bg);color:#f6f8ff}
+:root[data-theme=dark] .hero h1 a{text-decoration:none}
+:root[data-theme=dark] .hero p{color:var(--sky-fg)}
+:root[data-theme=dark] .hero-art img{box-shadow:0 22px 50px #03081f80}
+:root[data-theme=dark] .button{background:var(--gold-bg);color:#2b1f00;text-decoration:none}
+:root[data-theme=dark] .button:hover{background:#ffd45f}
+:root[data-theme=dark] .play video{border:6px solid var(--navy-bd);background:var(--navy-bg)}
+:root[data-theme=dark] .steps li{background:var(--card-bg);border:1px solid var(--line-bd);color:var(--muted-fg)}
+:root[data-theme=dark] .steps li::before{background:var(--blue-bg);color:#fff}
+:root[data-theme=dark] .steps strong,:root[data-theme=dark] .modes strong{color:var(--ink-fg)}
+:root[data-theme=dark] .modes li{background:var(--card-bg);border:1px solid var(--line-bd);color:var(--muted-fg)}
+:root[data-theme=dark] .faq details{border-bottom:1px solid var(--line-bd)}
+:root[data-theme=dark] .faq details div{color:var(--muted-fg)}
+:root[data-theme=dark] .foot{border-top:1px solid var(--line-bd)}
+:root[data-theme=dark] .foot small{color:var(--muted-fg)}
+:root[data-theme=dark] .article{background:var(--card-bg);border:1px solid var(--line-bd)}
+:root[data-theme=dark] .article a{color:var(--blue-fg)}
+:root[data-theme=dark] .article .muted{color:var(--muted-fg)}
+:root[data-theme=dark] .article .summary,:root[data-theme=dark] .article .toc,:root[data-theme=dark] .article .contact-box{background:var(--paper-bg);border:1px solid var(--line-bd)}
+:root[data-theme=dark] .article th,:root[data-theme=dark] .article td{border:1px solid var(--line-bd)}
+:root[data-theme=dark] .article .faq-item{border-bottom:1px solid var(--line-bd)}

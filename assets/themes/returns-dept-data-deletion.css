@@ -1,0 +1,16 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=dark] body{background:#150e02;color:#ebd1e6}
+:root[data-theme=dark] a{color:#7ec9d2}
+:root[data-theme=dark] .skip:focus{background:#1d171c}
+:root[data-theme=dark] header{background:#2e1b2b}
+:root[data-theme=dark] header a{color:#fff6e2;text-decoration:none}
+:root[data-theme=dark] header a[aria-current]{text-decoration:underline}
+:root[data-theme=dark] .hero{background:#2e1b2b url(/returns-dept/assets/street.webp) center 30%/cover;color:#fff6e2}
+:root[data-theme=dark] .hero .card{background:rgba(46,27,43,.86);border:2px solid #42321e}
+:root[data-theme=dark] .hero h1 span{color:#ffc247}
+:root[data-theme=dark] .btn{background:#c8392e;color:#fff;text-decoration:none;border:2px solid #715b6d;box-shadow:0 6px 0 #8e241d}
+:root[data-theme=dark] .tile{background:#1d171c;border:2px solid #42321e}
+:root[data-theme=dark] .shots img{border:3px solid #715b6d}
+:root[data-theme=dark] details{background:#1d171c;border:2px solid #42321e}
+:root[data-theme=dark] footer{background:#2e1b2b;color:#fff6e2}
+:root[data-theme=dark] footer a{color:#ffd889}
