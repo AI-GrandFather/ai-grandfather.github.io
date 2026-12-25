@@ -770,3 +770,12 @@ input[type="range"] {
   .arch-flow { grid-template-columns: 1fr; }
   .arch-arrow { transform: rotate(90deg); padding: 4px 0; }
 }
+
+/* smallest phones */
+@media (max-width: 350px) {
+  .calc-grid { grid-template-columns: minmax(0, 1fr); }
+  .calc-grid * { min-width: 0; }
+  .calc-results { grid-template-columns: minmax(0, 1fr); }
+  .calc-results > *, .calc-controls > * { flex-wrap: wrap; }
+  .calc-controls, .calc-results { padding-left: 16px; padding-right: 16px; }
+}
