@@ -14,7 +14,7 @@
 
 ## Open source
 
-- [GitHub](https://github.com/AI-GrandFather): 10 developer and security tools with zero dependencies and an MIT license, such as env-vault-doctor (finds leaked secrets in .env files), apk-ipa-xray (inspects iPhone and Android app files), git-archaeologist, mcp-sandbox-inspector, sqlite-time-machine and wirepeek.
+- [GitHub](https://github.com/AI-GrandFather): 20 developer and security tools with zero dependencies and an MIT license, such as env-vault-doctor (finds leaked secrets in .env files), apk-ipa-xray (inspects iPhone and Android app files), git-archaeologist, mcp-sandbox-inspector, sqlite-time-machine and wirepeek.
 
 # Mobile games
 
