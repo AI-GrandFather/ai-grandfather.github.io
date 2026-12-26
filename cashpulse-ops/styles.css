@@ -584,3 +584,5 @@ input[type="range"] {
   .ladder-grid, .security-grid, .calc-stats, .hero-metrics { grid-template-columns: 1fr; }
   .security-box { padding: 22px; }
 }
+.free-tool{margin:18px 0 0;font-size:1rem;line-height:1.6}
+.free-tool a{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:4px 0}

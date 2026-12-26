@@ -717,3 +717,5 @@ input[type="range"] {
   .assess-grid { grid-template-columns: 1fr; }
   .assess-metrics { grid-template-columns: 1fr; }
 }
+.free-tool{margin:18px 0 0;font-size:1rem;line-height:1.6}
+.free-tool a{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:4px 0}
