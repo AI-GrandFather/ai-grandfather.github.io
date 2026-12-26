@@ -2,7 +2,7 @@
 
 > Independent developer of casual puzzle games for iPhone, iPad and Android. This file lists every game with its current names, stores and official pages.
 
-- Contact: atharmushtaq9@gmail.com
+- Contact: athar@atharbuilds.com
 - Developer on the App Store: https://apps.apple.com/developer/id1855235014
 - Website: https://ai-grandfather.github.io/
 
