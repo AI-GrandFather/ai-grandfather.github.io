@@ -34,7 +34,7 @@
 
 ## Business app
 
-- [TradeSlip](https://atharbuilds.com/tradeslip/): receipts, signed estimates, invoices and federal tax estimates for US contractors, tradespeople and freelancers. Coming soon to iPhone and iPad.
+- [TradeSlip](https://atharbuilds.com/tradeslip/): receipts, signed estimates, invoices and tax estimates for US contractors, tradespeople and freelancers. Coming soon to iPhone and iPad.
 
 ## Cake Cut: Slice Puzzle Game (formerly Fair Slice)
 
