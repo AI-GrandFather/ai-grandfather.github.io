@@ -12,6 +12,16 @@
 - [ChurnShield Ops](https://atharbuilds.com/churn-shield/): early warning of customer cancellations for software companies. $3,500 setup, optional $1,500/month.
 - [DealDossier Ops](https://atharbuilds.com/deal-dossier/): deal screening and one-page memos for search funds, private equity and real estate. $5,000 setup, optional $2,000/month.
 
+## Free tools for businesses
+
+They run in the browser or in your own account. Files are not uploaded.
+
+- [cashpulse](https://ai-grandfather.github.io/cashpulse/): turns a list of unpaid invoices into polite follow-up emails, one per customer.
+- [quote-followup](https://ai-grandfather.github.io/quote-followup/): writes to customers who never answered a quote, by email or text.
+- [rfp-forge](https://ai-grandfather.github.io/rfp-forge/): turns an RFP into an Excel checklist of every requirement, with page numbers.
+- [missed-call-textback](https://ai-grandfather.github.io/missed-call-textback/): texts back every missed call from your own Twilio number.
+- [n8n-checkup](https://ai-grandfather.github.io/n8n-checkup/): finds what will go wrong in an n8n workflow, and how to fix it.
+
 ## Open source
 
 - [GitHub](https://github.com/AI-GrandFather): 23 developer tools under the MIT license, such as storeproof (finds what would get an app rejected by the App Store or Google Play), agentundo (undoes what an AI coding agent did to your files), env-vault-doctor (finds leaked secrets in .env files), apk-ipa-xray (inspects iPhone and Android app files), git-archaeologist, mcp-sandbox-inspector, sqlite-time-machine and wirepeek.
