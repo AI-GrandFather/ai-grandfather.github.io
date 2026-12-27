@@ -69,6 +69,18 @@ They run in the browser or in your own account. Files are not uploaded.
 - Good for: people who like cozy merge games, fruit drop puzzles and light mystery stories.
 - App Store: https://apps.apple.com/app/id6839603853
 
+## Returns Dept. in detail
+
+- Goal: run the night shift at an old parcel depot. Open returned boxes, mend what is broken, sell it, and use the money to repair the depot room by room.
+- Boxes: open one, three or the whole pallet. The mark on each box hints at what is inside. Mending includes sewing tears, washing off mud and taping cracks.
+- Story: six rooms and thirty repairs. Every repair turns up another clue in a mystery about photos from tomorrow and a clock nobody should sell. The story can be played again.
+- Cases: some parcels have lost their name. Read the clues and choose the right neighbour. New cases keep coming after the story ends.
+- Platforms: iPhone and iPad, iOS 15 or later. Languages: 14. Released 27 December 2026.
+- Price: free with ads and optional purchases, including an optional Manager Pass subscription. Boxes are bought only with money earned in the game. No account needed. Can be played offline.
+- Good for: people who like unboxing, cozy repair games and light mystery stories.
+- App Store: https://apps.apple.com/app/id6851804802
+- Website: https://atharbuilds.com/returns-dept/
+
 ## Block Crush in detail
 
 - Goal: fit block pieces onto an 8×8 board, clear rows and columns, and chain clears to beat your best score.
