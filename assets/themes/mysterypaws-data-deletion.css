@@ -1,0 +1,29 @@
+/* Made by tools/themes.mjs. Do not edit. */
+:root[data-theme=dark]{--ink-bg:#1d2b45;--ink-fg:#c3d6f8;--ink-bd:#57647b;--ink-sh:#1d2b45;--muted-bg:#4d5a70;--muted-fg:#b1c0d9;--muted-bd:#57647a;--muted-sh:#4d5a70;--paper-bg:#101318;--paper-fg:#f3faf9;--paper-bd:#313736;--paper-sh:#313736;--cream-bg:#161a1f;--cream-fg:#fffdf6;--cream-bd:#373530;--cream-sh:#373530;--line-bg:#1e2f2d;--line-fg:#c9dedb;--line-bd:#283937;--line-sh:#283937;--berry-bg:#1f6f70;--berry-fg:#80cacb;--berry-bd:#486b6b;--berry-sh:#1f6f70;--orange-bg:#f7c548;--orange-fg:#f7c548;--orange-bd:#f7c548;--orange-sh:#3c3423}
+:root[data-theme=dark] body{background:var(--paper-bg);color:var(--ink-fg)}
+:root[data-theme=dark] a{color:inherit}
+:root[data-theme=dark] a:focus-visible,:root[data-theme=dark] button:focus-visible,:root[data-theme=dark] textarea:focus-visible,:root[data-theme=dark] select:focus-visible{outline:3px solid #486b6b}
+:root[data-theme=dark] .brand{text-decoration:none;color:var(--ink-fg)}
+:root[data-theme=dark] .hero{background:#17595b;color:var(--paper)}
+:root[data-theme=dark] .hero p{color:#d6efec}
+:root[data-theme=dark] .hero-art{box-shadow:0 17px 42px #22051966}
+:root[data-theme=dark] .button,:root[data-theme=dark] button{border:0;background:var(--orange-bg);color:#1d2b45}
+:root[data-theme=dark] .button{text-decoration:none}
+:root[data-theme=dark] .listing,:root[data-theme=dark] .article{background:var(--cream-bg);border:1px solid var(--line-bd)}
+:root[data-theme=dark] select{background:#161a1f;color:var(--ink-fg);border:1px solid var(--line-bd)}
+:root[data-theme=dark] .field{border:1px solid var(--line-bd);background:var(--paper-bg)}
+:root[data-theme=dark] .field textarea{color:var(--ink-fg);border:1px solid var(--line-bd);background:#161a1f}
+:root[data-theme=dark] .count,:root[data-theme=dark] .status,:root[data-theme=dark] .article .muted{color:var(--muted-fg)}
+:root[data-theme=dark] footer{border-top:1px solid var(--line-bd)}
+:root[data-theme=dark] .skip-link{background:var(--cream-bg)}
+:root[data-theme=dark] .landing-section > p{color:var(--muted-fg)}
+:root[data-theme=dark] .play-steps li{border:1px solid var(--line-bd);background:var(--cream-bg)}
+:root[data-theme=dark] .play-steps li::marker{color:var(--berry-fg)}
+:root[data-theme=dark] .play-steps p{color:var(--muted-fg)}
+:root[data-theme=dark] .worlds figure{background:#2a1e03}
+:root[data-theme=dark] .worlds figure:nth-child(2){background:#331c25}
+:root[data-theme=dark] .worlds figure:nth-child(3){background:#152325}
+:root[data-theme=dark] .faq details{border-bottom:1px solid var(--line-bd)}
+:root[data-theme=dark] .faq details p{color:var(--muted-fg)}
+:root[data-theme=dark] .faq summary:focus-visible{outline:3px solid #486b6b}
+:root[data-theme=dark] .shots small{color:var(--berry-fg)}
