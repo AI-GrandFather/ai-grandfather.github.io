@@ -99,7 +99,7 @@
 :root[data-theme=dark] .store:hover{background:#2c303d}
 :root[data-theme=dark] .phone{border:6px solid var(--ink-bd);background:var(--ink-bg)}
 :root[data-theme=dark] .cakecut{background:#28171e}
-:root[data-theme=dark] .returns{background:#171f17}
+:root[data-theme=dark] .returns{background:#171f17}:root[data-theme=dark] .horsehop{background:#141d26}:root[data-theme=dark] .mysterypaws{background:#241912}
 :root[data-theme=dark] .about p{color:var(--mute-fg)}
 :root[data-theme=dark] .open p{color:var(--mute-fg)}
 :root[data-theme=dark] .open li a{border-top:1px solid var(--line-bd);text-decoration:none}
