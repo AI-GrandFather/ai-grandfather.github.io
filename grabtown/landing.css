@@ -1,0 +1,27 @@
+.skip-link {position:absolute;left:12px;top:12px;padding:8px 13px;background:var(--cream);transform:translateY(-200%);z-index:2}
+.skip-link:focus {transform:none}
+.landing-section {margin:clamp(26px,5vw,54px) 0}
+.landing-section h2 {font-size:clamp(1.65rem,4vw,2.65rem);margin:0 0 12px}
+.landing-section > p {max-width:68ch;margin-top:0;color:var(--muted)}
+.play-steps,.worlds {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0;padding:0}
+.play-steps li {list-style-position:inside;padding:19px;border:1px solid var(--line);background:var(--cream);border-radius:16px}
+.play-steps li::marker {font-weight:800;color:var(--berry)}
+.play-steps h3 {display:inline;margin:0;font-size:1.1rem}
+.play-steps p {margin:.5rem 0 0;color:var(--muted)}
+.worlds figure {margin:0;text-align:center;padding:14px 10px 13px;border-radius:20px;background:#fce4b8}
+.worlds figure:nth-child(2) {background:#d8f9f7}
+.worlds figure:nth-child(3) {background:#d9ebef}
+.worlds img {display:block;max-width:100%;height:clamp(70px,15vw,150px);object-fit:contain;margin:auto}
+.worlds figcaption {font:700 clamp(.88rem,2.4vw,1.24rem) Geist,system-ui,sans-serif;margin-top:6px}
+.faq details {border-bottom:1px solid var(--line);padding:13px 0}
+.faq summary {font-weight:700;cursor:pointer}
+.faq details p {margin:8px 0 2px;color:var(--muted)}
+.faq summary:focus-visible {outline:3px solid #45a9a3;outline-offset:3px}
+@media(max-width:640px){.play-steps{grid-template-columns:1fr}.worlds{gap:7px}.worlds figure{padding-inline:4px}}
+.shots {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:20px}
+.shots figure {margin:0;text-align:center}
+.shots img {display:block;width:100%;height:auto;border-radius:16px}
+.shots figcaption {font:700 1.05rem Geist,system-ui,sans-serif;margin-top:9px}
+.shots small {display:block;font:600 .82rem Geist,system-ui,sans-serif;color:var(--berry)}
+@media(max-width:760px){.shots {grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px}.shots figure {scroll-snap-align:start}}
+@media (min-width:760px){.shots{display:grid;grid-template-columns:repeat(6,1fr)}}
