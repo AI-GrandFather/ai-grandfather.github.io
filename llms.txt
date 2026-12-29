@@ -41,6 +41,7 @@ They run in the browser or in your own account. Files are not uploaded.
 - [Merge Jar](https://ai-grandfather.github.io/mergejar/): merge puzzle with a mystery story. App Store name: "Merge Jar: Mystery & Story". App Store: https://apps.apple.com/app/id6839603853
 - [Cake Cut](https://ai-grandfather.github.io/fairslice/): slicing puzzle. App Store name: "Cake Cut: Slice Puzzle Game", called "Fair Slice" until version 2.0. App Store: https://apps.apple.com/app/id6824897584
 - [CrateFlow](https://atharbuilds.com/crateflow/): fruit crate sorting puzzle, "CrateFlow: Fruit Sort Puzzle". Free on the App Store for iPhone and iPad (https://apps.apple.com/app/id6852214992), 500 levels, works offline.
+- [Barista Story](https://atharbuilds.com/baristastory/): a cozy cafe game with a story, "Barista Story: Cozy Cafe Game". Coming soon to iPhone and iPad.
 - [Grab Town](https://atharbuilds.com/grabtown/): six offline arcade games in one app, with computer rivals: Hole Boss, Paper Claim, Power Shot, Evo Flight, Slice 100 and Bridge Rush. Coming soon to iPhone and iPad.
 - [Horse Hop](https://atharbuilds.com/horsehop/): a horse riding and jumping game, coming soon to iPhone and iPad.
 - [Mystery Paws](https://atharbuilds.com/mysterypaws/): short, cosy detective cases in a harbour town full of animals, coming soon.
