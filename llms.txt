@@ -98,3 +98,8 @@ They run in the browser or in your own account. Files are not uploaded.
 - Terms of use: https://ai-grandfather.github.io/terms-of-use.html
 - Support: https://ai-grandfather.github.io/support.html
 - Data deletion: https://ai-grandfather.github.io/data-deletion.html
+
+## Guides
+- [How to Get the Watermelon in a Fruit Merge Game](https://atharbuilds.com/guides/fruit-merge-tips/): The fruit order, the points for every merge and seven tips to reach the watermelon, written by the developer of Merge Jar.
+- [Block Puzzle Tips: How to Score More on an 8×8 Board](https://atharbuilds.com/guides/block-puzzle-tips/): Why three lines at once pay six times as much as one, how combos multiply, and how to keep an 8×8 block puzzle board open.
+- [iPhone Games That Work Offline: How to Check, and Four Free Ones](https://atharbuilds.com/guides/offline-iphone-games/): How to test whether an iPhone game really works without Wi-Fi, what stops working offline, and four free puzzle games that do.
