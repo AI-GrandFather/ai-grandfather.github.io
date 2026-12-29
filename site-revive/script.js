@@ -6,37 +6,6 @@
 (function () {
   "use strict";
 
-  // 1. Before / After Conversion Slider
-  const baRange = document.getElementById("baRange");
-  const baBeforeLayer = document.getElementById("baBeforeLayer");
-  const baDivider = document.getElementById("baDivider");
-  const presetButtons = document.querySelectorAll("[data-ba-preset]");
-
-  function setSplit(pct) {
-    const clamped = Math.max(5, Math.min(95, Number(pct)));
-    if (baRange) baRange.value = String(clamped);
-    if (baBeforeLayer) {
-      baBeforeLayer.style.clipPath = `inset(0 ${100 - clamped}% 0 0)`;
-    }
-    if (baDivider) {
-      baDivider.style.left = `${clamped}%`;
-    }
-    presetButtons.forEach((btn) => {
-      const target = Number(btn.getAttribute("data-ba-preset"));
-      btn.classList.toggle("is-active", Math.abs(target - clamped) <= 4);
-    });
-  }
-
-  if (baRange) {
-    baRange.addEventListener("input", (e) => setSplit(e.target.value));
-    presetButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        setSplit(btn.getAttribute("data-ba-preset"));
-      });
-    });
-    setSplit(50);
-  }
-
   // 2. Website Revenue Leak Calculator (with Industry Presets + .md Export)
   const visitorsInput = document.getElementById("visitorsInput");
   const convInput = document.getElementById("convInput");

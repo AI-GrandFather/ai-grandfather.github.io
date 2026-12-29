@@ -68,16 +68,12 @@
 :root[data-theme=dark] .new{background:#17191f}
 :root[data-theme=dark] .nb .main{background:#d9560b}
 :root[data-theme=dark] .new .sub{color:var(--mute-fg)}
-:root[data-theme=dark] .tiles i{background:#2a180b}
-:root[data-theme=dark] .tiles i:nth-child(2){background:#392211}
-:root[data-theme=dark] .tiles i:nth-child(3){background:#49311f}
+:root[data-theme=dark] .tiles li{background:#392211;color:#ffd3b5}
 :root[data-theme=dark] .old{background:#33301f}
 :root[data-theme=dark] .old b{background:#2b270a;color:#ffb5ac}
 :root[data-theme=dark] .old u{color:#b9cbfe}
-:root[data-theme=dark] .old span{background:#423d29;border:2px ridge #383627}
-:root[data-theme=dark] .bar{background:var(--ink-bg)}
-:root[data-theme=dark] .bar::after{background:#17191f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2311131a' stroke-width='1.600' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 6l-4 4 4 4M13 6l4 4-4 4'/%3E%3C/svg%3E") 50%/22px no-repeat;box-shadow:0 0 0 1px var(--line-sh),0 6px 16px #11131a33}
-:root[data-theme=dark] .compare:has(input:focus-visible) .bar::after{outline:2px solid var(--blue-bd)}
+:root[data-theme=dark] .old{color:#ddd7bd}
+:root[data-theme=dark] .old p{background:#423d29;border:2px ridge #383627}
 :root[data-theme=dark] .how{background:var(--tint-bg)}
 :root[data-theme=dark] .table{border-bottom:1px solid var(--line-bd)}
 :root[data-theme=dark] .table a{border-top:1px solid var(--line-bd);text-decoration:none}

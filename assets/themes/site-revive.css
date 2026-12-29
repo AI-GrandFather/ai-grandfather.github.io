@@ -29,9 +29,7 @@
 :root[data-theme=dark] .pill-btn{border:1px solid var(--line-strong-bd);background:var(--card-bg);color:var(--ink-muted-fg)}
 :root[data-theme=dark] .pill-btn:hover{border-color:var(--ink-bd);color:var(--ink-fg)}
 :root[data-theme=dark] .pill-btn.is-active{background:var(--ink-bg);border-color:var(--ink-bd);color:#FFFFFF}
-:root[data-theme=dark] .ba-stage{border:1px solid var(--line-strong-bd);box-shadow:var(--shadow-sh);background:var(--card-bg)}
-:root[data-theme=dark] .ba-divider{background:var(--accent-bg)}
-:root[data-theme=dark] .ba-knob{background:var(--accent-bg);color:#FFFFFF;box-shadow:0 6px 18px rgba(20, 20, 19, 0.25);border:2px solid #353535}
+:root[data-theme=dark] .ba-layer{border:1px solid var(--line-strong-bd);box-shadow:var(--shadow-sh);background:var(--card-bg)}
 :root[data-theme=dark] .mock-bar{background:#221f18;border-bottom:1px solid var(--line-bd)}
 :root[data-theme=dark] .mock-bar-old{background:#2f2b25}
 :root[data-theme=dark] .mock-url{color:var(--ink-muted-fg)}

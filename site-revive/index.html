@@ -80,25 +80,48 @@
       </div>
     </section>
 
-    <!-- BEFORE / AFTER INTERACTIVE SLIDER -->
+    <!-- BEFORE / AFTER, SIDE BY SIDE -->
     <section id="before-after" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">BEFORE AND AFTER</p>
-          <h2>Drag to see what a 48-hour rebuild fixes.</h2>
+          <h2>See what a 48-hour rebuild fixes.</h2>
           <p class="section-sub">
-            Many good local businesses have slow, crowded websites that hide the phone number. Slide to compare. This is a made-up business, and the numbers are examples.
+            Many good local businesses have slow, crowded websites that hide the phone number. This is a made-up business, and the numbers are examples.
           </p>
         </div>
 
-        <div class="ba-controls" role="group" aria-label="Comparison view presets">
-          <button type="button" class="pill-btn" data-ba-preset="15">Show Old Site</button>
-          <button type="button" class="pill-btn is-active" data-ba-preset="50">50 / 50 Split</button>
-          <button type="button" class="pill-btn" data-ba-preset="88">Show New Site</button>
-        </div>
+        <div class="ba-stage">
+          <!-- BEFORE LAYER -->
+          <div class="ba-layer ba-before" aria-label="Before: 2016 WordPress Template">
+            <div class="mock-browser mock-before">
+              <div class="mock-bar mock-bar-old">
+                <span class="mock-url">Example business · before</span>
+                <span class="mock-badge badge-bad">4.8s LOAD &middot; SCORE 38/100</span>
+              </div>
+              <div class="mock-old-nav">
+                <span class="mock-old-logo">Welcome to Aurelia!!</span>
+                <span class="mock-old-links">Home | About Us | Services | Gallery | Blog | Staff | Policies | FAQ | Contact</span>
+              </div>
+              <div class="mock-old-body">
+                <div class="mock-old-banner">
+                  <div class="mock-old-popup">
+                    <strong>SUBSCRIBE TO OUR 2017 NEWSLETTER!</strong>
+                    <span>Enter email for 5% off (no mobile close button)</span>
+                  </div>
+                  <h3>WELCOME TO OUR OFFICIAL WEBSITE</h3>
+                  <p>We have been proudly serving the Austin area with quality spa services since 2014. Please navigate our menu above or fill out our 14-field contact page to inquire about appointments...</p>
+                  <div class="mock-old-warnings">
+                    <span>&#9888; 34 plugins slowing it down</span>
+                    <span>&#9888; No tap-to-call button</span>
+                    <span>&#9888; Only 1.1% of visitors call</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
 
-        <div class="ba-stage" id="baStage">
-          <!-- AFTER LAYER (Full Background) -->
+          <!-- AFTER LAYER -->
           <div class="ba-layer ba-after" aria-label="After: SiteRevive 48-Hour Rebuild">
             <div class="mock-browser mock-after">
               <div class="mock-bar">
@@ -136,49 +159,6 @@
               </div>
             </div>
           </div>
-
-          <!-- BEFORE LAYER (Clipped Foreground) -->
-          <div class="ba-layer ba-before" id="baBeforeLayer" aria-label="Before: 2016 WordPress Template">
-            <div class="mock-browser mock-before">
-              <div class="mock-bar mock-bar-old">
-                <span class="mock-url">Example business · before</span>
-                <span class="mock-badge badge-bad">4.8s LOAD &middot; SCORE 38/100</span>
-              </div>
-              <div class="mock-old-nav">
-                <span class="mock-old-logo">Welcome to Aurelia!!</span>
-                <span class="mock-old-links">Home | About Us | Services | Gallery | Blog | Staff | Policies | FAQ | Contact</span>
-              </div>
-              <div class="mock-old-body">
-                <div class="mock-old-banner">
-                  <div class="mock-old-popup">
-                    <strong>SUBSCRIBE TO OUR 2017 NEWSLETTER!</strong>
-                    <span>Enter email for 5% off (no mobile close button)</span>
-                  </div>
-                  <h3>WELCOME TO OUR OFFICIAL WEBSITE</h3>
-                  <p>We have been proudly serving the Austin area with quality spa services since 2014. Please navigate our menu above or fill out our 14-field contact page to inquire about appointments...</p>
-                  <div class="mock-old-warnings">
-                    <span>&#9888; 34 plugins slowing it down</span>
-                    <span>&#9888; No tap-to-call button</span>
-                    <span>&#9888; Only 1.1% of visitors call</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- DRAG HANDLE -->
-          <div class="ba-divider" id="baDivider" aria-hidden="true">
-            <div class="ba-knob">&#8596;</div>
-          </div>
-          <input
-            type="range"
-            id="baRange"
-            class="ba-range"
-            min="5"
-            max="95"
-            value="50"
-            aria-label="Compare before and after website rebuild"
-          />
         </div>
 
         <div class="ba-summary-grid">

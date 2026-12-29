@@ -27,9 +27,6 @@
   new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, { threshold: .3 }).observe(stage);
   setInterval(() => { if (run && seen && !over && !document.hidden && ++wait >= 6) show(now + 1); }, 1000);
 
-  const cmp = $('#compare'), range = cmp.querySelector('input');
-  range.addEventListener('input', () => { play(false); cmp.style.setProperty('--x', range.value + '%'); });
-
   if (!calm) {
     const v = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: .2 });
     $$('video').forEach(x => v.observe(x));
