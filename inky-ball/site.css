@@ -20,3 +20,7 @@ p{margin:.5em 0}li{margin:.35em 0}
 .box{margin:20px 0;padding:16px 20px;background:#e9f0e2;border-left:5px solid var(--green);border-radius:12px}
 .box h2{margin-top:0}
 footer{padding-bottom:36px;color:var(--muted)}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:22px 0}
+.shots img{display:block;width:100%;height:auto;border-radius:18px;border:3px solid var(--line)}
+.soon{display:inline-block;margin:.4em 0 0;padding:.55em 1em;background:var(--green);color:var(--cream);border-radius:12px;font-weight:700}
+@media(max-width:760px){.shots{grid-template-columns:1fr 1fr}}
